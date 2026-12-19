@@ -1,0 +1,228 @@
+name: Update AEGIS Threat CSV
+
+on:
+  schedule:
+    - cron: "0 * * * *" # Runs every hour (change to "0 0 * * *" for once daily)
+  workflow_dispatch:    # Lets you click "Run workflow" manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  collect-csv:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          # <-- SECRET PASSED HERE (must match the secret name in Repo Settings)
+          token: ${{ secrets.DATA_PUSH_TOKEN }}
+
+      - name: Switch to dedicated data branch (avoids Netlify rebuilds)
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/data; then
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data
+            git rm -rf . || true
+          fi
+
+      - name: Fetch open feeds and update history.csv + summary.json
+        run: |
+          node << 'EOF'
+          const fs = require("fs");
+
+          const HEADER = "id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title";
+          const csvEsc = (v) => {
+            const s = String(v ?? "").replace(/[\r\n]+/g, " ").trim();
+            return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+          };
+
+          function parseCsvLine(line) {
+            const out = [];
+            let cur = "", inQ = false;
+            for (let i = 0; i < line.length; i++) {
+              const ch = line[i];
+              if (inQ) {
+                if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+                else if (ch === '"') inQ = false;
+                else cur += ch;
+              } else {
+                if (ch === '"') inQ = true;
+                else if (ch === ",") { out.push(cur); cur = ""; }
+                else cur += ch;
+              }
+            }
+            out.push(cur);
+            return out;
+          }
+
+          async function getJson(url) {
+            try {
+              const r = await fetch(url, {
+                headers: { "User-Agent": "AEGIS-AIVERSE-Collector/1.0" },
+                signal: AbortSignal.timeout(12000),
+              });
+              return r.ok ? await r.json() : null;
+            } catch {
+              return null;
+            }
+          }
+
+          (async () => {
+            const now = Date.now();
+            const cutoff30d = now - 30 * 86_400_000;
+            const rowsById = new Map();
+
+            // 1. Load existing history.csv (keeping last 30 days)
+            if (fs.existsSync("history.csv")) {
+              const lines = fs.readFileSync("history.csv", "utf8").split(/\r?\n/).slice(1);
+              for (const line of lines) {
+                if (!line.trim()) continue;
+                const [id, timestamp, category, source, severity, src_cc, dst_cc, indicator, title] = parseCsvLine(line);
+                const ts = Date.parse(timestamp);
+                if (id && Number.isFinite(ts) && ts >= cutoff30d) {
+                  rowsById.set(id, { id, timestamp, category, source, severity, src_cc, dst_cc, indicator, title });
+                }
+              }
+            }
+
+            const targets = ["US", "GB", "IE", "DE", "NL", "SG", "JP", "AU", "CA", "FR"];
+            const add = (ev) => {
+              if (!ev.id || rowsById.has(ev.id)) return;
+              rowsById.set(ev.id, ev);
+            };
+
+            // 2. abuse.ch Feodo Tracker (CC0 Botnet C2s)
+            const feodo = await getJson("https://feodotracker.abuse.ch/downloads/ipblocklist_recommended.json");
+            if (Array.isArray(feodo)) {
+              feodo.slice(0, 30).forEach((row, i) => {
+                const ts = Date.parse(row.last_online || row.first_seen) || now;
+                add({
+                  id: `feodo-${row.ip_address}-${row.port || 0}`,
+                  timestamp: new Date(ts).toISOString(),
+                  category: "C2",
+                  source: "FEODO-CC0",
+                  severity: "HIGH",
+                  src_cc: String(row.country || "US").toUpperCase().slice(0, 2),
+                  dst_cc: targets[i % targets.length],
+                  indicator: row.ip_address || "0.0.0.0",
+                  title: `${row.malware || "Botnet"} C2 active (${row.ip_address}:${row.port || 443})`,
+                });
+              });
+            }
+
+            // 3. Ransomware.live recent claims
+            const rmw = await getJson("https://api.ransomware.live/v2/recentvictims");
+            if (Array.isArray(rmw)) {
+              rmw.slice(0, 25).forEach((v) => {
+                const ts = Date.parse(v.discovered) || now;
+                add({
+                  id: `rmw-${v.group}-${v.victim}-${v.discovered || ""}`.replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 80),
+                  timestamp: new Date(ts).toISOString(),
+                  category: "RMW",
+                  source: "RANSOMWARE.LIVE",
+                  severity: "CRITICAL",
+                  src_cc: "RU",
+                  dst_cc: String(v.country || "US").toUpperCase().slice(0, 2),
+                  indicator: v.victim || v.group || "Unknown",
+                  title: `${v.group} claimed ${v.victim} (${v.activity || "Enterprise"})`,
+                });
+              });
+            }
+
+            // 4. SANS DShield top scanners
+            const dshield = await getJson("https://isc.sans.edu/api/sources/attacks/25?json");
+            if (Array.isArray(dshield)) {
+              const hourTag = new Date(now).toISOString().slice(0, 13);
+              dshield.slice(0, 25).forEach((row, i) => {
+                add({
+                  id: `dshield-${row.ip}-${hourTag}`,
+                  timestamp: new Date(now).toISOString(),
+                  category: "SCAN",
+                  source: "SANS-DSHIELD",
+                  severity: "MEDIUM",
+                  src_cc: String(row.country || "CN").toUpperCase().slice(0, 2),
+                  dst_cc: targets[(i + 2) % targets.length],
+                  indicator: row.ip || "0.0.0.0",
+                  title: `Active scanner ${row.ip} (${row.attacks || row.count || "?"} reports)`,
+                });
+              });
+            }
+
+            // 5. CISA KEV recent exploited CVEs
+            const kev = await getJson("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json");
+            if (Array.isArray(kev?.vulnerabilities)) {
+              kev.vulnerabilities.slice(-15).forEach((v, i) => {
+                const ts = Date.parse(v.dateAdded) || now;
+                add({
+                  id: `kev-${v.cveID}`,
+                  timestamp: new Date(ts).toISOString(),
+                  category: "WAF",
+                  source: "CISA-KEV",
+                  severity: "CRITICAL",
+                  src_cc: "XX",
+                  dst_cc: targets[i % targets.length],
+                  indicator: v.cveID,
+                  title: `${v.cveID}: ${v.vendorProject} ${v.product}`,
+                });
+              });
+            }
+
+            // Sort newest first & cap at 10,000 rows
+            const all = [...rowsById.values()]
+              .sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp))
+              .slice(0, 10000);
+
+            // Write history.csv
+            const csvLines = [
+              HEADER,
+              ...all.map((r) =>
+                [r.id, r.timestamp, r.category, r.source, r.severity, r.src_cc, r.dst_cc, r.indicator, r.title]
+                  .map(csvEsc)
+                  .join(",")
+              ),
+            ];
+            fs.writeFileSync("history.csv", csvLines.join("\n") + "\n", "utf8");
+
+            // Write lightweight summary.json for fast browser loading
+            const h24Cut = now - 86_400_000;
+            const d7Cut = now - 7 * 86_400_000;
+            let h24 = 0, d7 = 0;
+            const topSrc = {};
+            const byCat = {};
+
+            for (const r of all) {
+              const ts = Date.parse(r.timestamp);
+              if (ts >= d7Cut) d7++;
+              if (ts >= h24Cut) {
+                h24++;
+                if (r.src_cc && r.src_cc !== "XX") topSrc[r.src_cc] = (topSrc[r.src_cc] || 0) + 1;
+                byCat[r.category] = (byCat[r.category] || 0) + 1;
+              }
+            }
+
+            const summary = {
+              updatedAt: new Date(now).toISOString(),
+              counts: { h24, d7, d30: all.length },
+              byCategory24h: byCat,
+              topSources24h: Object.entries(topSrc).sort((a, b) => b[1] - a[1]).slice(0, 8),
+              recent: all.slice(0, 50),
+            };
+            fs.writeFileSync("summary.json", JSON.stringify(summary, null, 2), "utf8");
+            console.log(`Saved ${all.length} rows to history.csv (24h=${h24}, 7d=${d7})`);
+          })();
+          EOF
+
+      - name: Commit and push to data branch
+        run: |
+          git config user.name "AEGIS Telemetry Bot"
+          git config user.email "bot@aiverse.ie"
+          git add history.csv summary.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): update threat CSV ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push origin data
+          fi
