@@ -1,0 +1,574 @@
+{
+  "updatedAt": "2026-12-19T22:41:09.328Z",
+  "counts": {
+    "h24": 33,
+    "d7": 50,
+    "d30": 66
+  },
+  "byCategory24h": {
+    "SCAN": 25,
+    "RMW": 8
+  },
+  "topSources24h": [
+    [
+      "CN",
+      25
+    ],
+    [
+      "RU",
+      8
+    ]
+  ],
+  "recent": [
+    {
+      "id": "dshield-139.144.135.236-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "139.144.135.236",
+      "title": "Active scanner 139.144.135.236 (485 reports)"
+    },
+    {
+      "id": "dshield-173.255.247.156-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "173.255.247.156",
+      "title": "Active scanner 173.255.247.156 (480 reports)"
+    },
+    {
+      "id": "dshield-173.230.155.151-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "173.230.155.151",
+      "title": "Active scanner 173.230.155.151 (470 reports)"
+    },
+    {
+      "id": "dshield-194.195.208.213-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "194.195.208.213",
+      "title": "Active scanner 194.195.208.213 (467 reports)"
+    },
+    {
+      "id": "dshield-85.217.140.12-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "85.217.140.12",
+      "title": "Active scanner 85.217.140.12 (399 reports)"
+    },
+    {
+      "id": "dshield-85.217.140.40-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "85.217.140.40",
+      "title": "Active scanner 85.217.140.40 (387 reports)"
+    },
+    {
+      "id": "dshield-192.155.84.147-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "192.155.84.147",
+      "title": "Active scanner 192.155.84.147 (314 reports)"
+    },
+    {
+      "id": "dshield-143.42.227.223-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "143.42.227.223",
+      "title": "Active scanner 143.42.227.223 (309 reports)"
+    },
+    {
+      "id": "dshield-50.116.30.65-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "50.116.30.65",
+      "title": "Active scanner 50.116.30.65 (308 reports)"
+    },
+    {
+      "id": "dshield-45.56.72.13-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "45.56.72.13",
+      "title": "Active scanner 45.56.72.13 (305 reports)"
+    },
+    {
+      "id": "dshield-45.33.96.174-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "45.33.96.174",
+      "title": "Active scanner 45.33.96.174 (304 reports)"
+    },
+    {
+      "id": "dshield-45.33.7.4-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "45.33.7.4",
+      "title": "Active scanner 45.33.7.4 (303 reports)"
+    },
+    {
+      "id": "dshield-45.56.100.206-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "45.56.100.206",
+      "title": "Active scanner 45.56.100.206 (303 reports)"
+    },
+    {
+      "id": "dshield-209.99.186.8-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "209.99.186.8",
+      "title": "Active scanner 209.99.186.8 (302 reports)"
+    },
+    {
+      "id": "dshield-45.33.75.28-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "45.33.75.28",
+      "title": "Active scanner 45.33.75.28 (302 reports)"
+    },
+    {
+      "id": "dshield-96.126.106.177-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "96.126.106.177",
+      "title": "Active scanner 96.126.106.177 (299 reports)"
+    },
+    {
+      "id": "dshield-96.126.98.20-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "96.126.98.20",
+      "title": "Active scanner 96.126.98.20 (299 reports)"
+    },
+    {
+      "id": "dshield-45.33.96.41-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "45.33.96.41",
+      "title": "Active scanner 45.33.96.41 (298 reports)"
+    },
+    {
+      "id": "dshield-45.56.82.11-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "45.56.82.11",
+      "title": "Active scanner 45.56.82.11 (297 reports)"
+    },
+    {
+      "id": "dshield-45.33.16.187-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "45.33.16.187",
+      "title": "Active scanner 45.33.16.187 (297 reports)"
+    },
+    {
+      "id": "dshield-50.116.44.20-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "50.116.44.20",
+      "title": "Active scanner 50.116.44.20 (297 reports)"
+    },
+    {
+      "id": "dshield-97.107.134.31-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "97.107.134.31",
+      "title": "Active scanner 97.107.134.31 (296 reports)"
+    },
+    {
+      "id": "dshield-45.79.214.122-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "45.79.214.122",
+      "title": "Active scanner 45.79.214.122 (295 reports)"
+    },
+    {
+      "id": "dshield-139.177.206.6-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "139.177.206.6",
+      "title": "Active scanner 139.177.206.6 (295 reports)"
+    },
+    {
+      "id": "dshield-162.216.16.86-2026-12-19T22",
+      "timestamp": "2026-12-19T22:41:09.328Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "162.216.16.86",
+      "title": "Active scanner 162.216.16.86 (295 reports)"
+    },
+    {
+      "id": "rmw-ven0m-Cens-2026-12-19T15_13_53_268569_00_00",
+      "timestamp": "2026-12-19T15:13:53.268Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CH",
+      "indicator": "Cens",
+      "title": "ven0m claimed Cens (Not Found)"
+    },
+    {
+      "id": "rmw-Barracuda-Industrial_Louvers__Inc_-2026-12-19T13_20_46_434247_00_00",
+      "timestamp": "2026-12-19T13:20:46.434Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Industrial Louvers, Inc.",
+      "title": "Barracuda claimed Industrial Louvers, Inc. (Manufacturing)"
+    },
+    {
+      "id": "rmw-qilin-ExteNet_Systems-2026-12-19T13_14_48_212016_00_00",
+      "timestamp": "2026-12-19T13:14:48.212Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "ExteNet Systems",
+      "title": "qilin claimed ExteNet Systems (Technology)"
+    },
+    {
+      "id": "rmw-Falcon-Hilcorp_Energy_Company-2026-12-19T09_24_47_005951_00_00",
+      "timestamp": "2026-12-19T09:24:47.005Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Hilcorp Energy Company",
+      "title": "Falcon claimed Hilcorp Energy Company (Energy & Utilities)"
+    },
+    {
+      "id": "rmw-Falcon-Transocean_Ltd-2026-12-19T09_23_55_975138_00_00",
+      "timestamp": "2026-12-19T09:23:55.975Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CH",
+      "indicator": "Transocean Ltd",
+      "title": "Falcon claimed Transocean Ltd (Energy & Utilities)"
+    },
+    {
+      "id": "rmw-TheCabal-USPS___Sample_Pack__10_datasets_-2026-12-19T04_02_11_375310_00_00",
+      "timestamp": "2026-12-19T04:02:11.375Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "USPS — Sample Pack (10 datasets)",
+      "title": "TheCabal claimed USPS — Sample Pack (10 datasets) (Government & Defense)"
+    },
+    {
+      "id": "rmw-EndZone-Banlaw_com-2026-12-19T02_52_18_566684_00_00",
+      "timestamp": "2026-12-19T02:52:18.566Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "AU",
+      "indicator": "Banlaw.com",
+      "title": "EndZone claimed Banlaw.com (Professional Services)"
+    },
+    {
+      "id": "rmw-EndZone-UCA_General_Insurance_Services__Inc_-2026-12-19T02_51_58_334828_00_0",
+      "timestamp": "2026-12-19T02:51:58.334Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "PH",
+      "indicator": "UCA General Insurance Services, Inc.",
+      "title": "EndZone claimed UCA General Insurance Services, Inc. (Financial Services)"
+    },
+    {
+      "id": "rmw-Tempest-MERCURY_DRUG_CORPORATION-2026-12-18T22_04_28_164690_00_00",
+      "timestamp": "2026-12-18T22:04:28.164Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "PH",
+      "indicator": "MERCURY DRUG CORPORATION",
+      "title": "Tempest claimed MERCURY DRUG CORPORATION (Retail & E-Commerce)"
+    },
+    {
+      "id": "rmw-rhysida-AidKit-2026-12-18T21_17_30_423141_00_00",
+      "timestamp": "2026-12-18T21:17:30.423Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "AidKit",
+      "title": "rhysida claimed AidKit (Healthcare)"
+    },
+    {
+      "id": "rmw-rhysida-Levitt-Safety-2026-12-18T21_16_57_678532_00_00",
+      "timestamp": "2026-12-18T21:16:57.678Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CA",
+      "indicator": "Levitt-Safety",
+      "title": "rhysida claimed Levitt-Safety (Manufacturing)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-Chiomenti-2026-12-18T20_50_22_105498_00_00",
+      "timestamp": "2026-12-18T20:50:22.105Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IT",
+      "indicator": "Chiomenti",
+      "title": "2027 Dataleaks claimed Chiomenti (Professional Services)"
+    },
+    {
+      "id": "rmw-Shiba-City_And_County_Of_Honolulu-2026-12-18T17_15_38_086881_00_00",
+      "timestamp": "2026-12-18T17:15:38.086Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "City And County Of Honolulu",
+      "title": "Shiba claimed City And County Of Honolulu (Government & Defense)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-iqvia_com-2026-12-18T14_20_26_766491_00_00",
+      "timestamp": "2026-12-18T14:20:26.766Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "iqvia.com",
+      "title": "2027 Dataleaks claimed iqvia.com (Healthcare)"
+    },
+    {
+      "id": "rmw-Handsome_Boy_Hacking_Club-VAST_Data-2026-12-18T13_23_16_475588_00_00",
+      "timestamp": "2026-12-18T13:23:16.475Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IL",
+      "indicator": "VAST Data",
+      "title": "Handsome Boy Hacking Club claimed VAST Data (Technology)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-knightsplc_com-2026-12-18T13_20_26_409580_00_00",
+      "timestamp": "2026-12-18T13:20:26.409Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "GB",
+      "indicator": "knightsplc.com",
+      "title": "2027 Dataleaks claimed knightsplc.com (Financial Services)"
+    },
+    {
+      "id": "rmw-Sub-Rosa-Wilshire_Law_Firm-2026-12-18T11_25_18_267781_00_00",
+      "timestamp": "2026-12-18T11:25:18.267Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Wilshire Law Firm",
+      "title": "Sub-Rosa claimed Wilshire Law Firm (Professional Services)"
+    },
+    {
+      "id": "rmw-rhysida-Shelby_County__Indiana-2026-12-18T09_10_27_169697_00_00",
+      "timestamp": "2026-12-18T09:10:27.169Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Shelby County, Indiana",
+      "title": "rhysida claimed Shelby County, Indiana (Government & Defense)"
+    },
+    {
+      "id": "rmw-rhysida-Nanc_Contabilidade-2026-12-18T08_14_04_363648_00_00",
+      "timestamp": "2026-12-18T08:14:04.363Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "BR",
+      "indicator": "Nanc Contabilidade",
+      "title": "rhysida claimed Nanc Contabilidade (Professional Services)"
+    },
+    {
+      "id": "rmw-incransom-issep_be-2026-12-18T08_11_06_002049_00_00",
+      "timestamp": "2026-12-18T08:11:06.002Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "BE",
+      "indicator": "issep.be",
+      "title": "incransom claimed issep.be (Education)"
+    },
+    {
+      "id": "rmw-medusalocker-Hawaii_Real_Estate_Loan_Document_Archive-2026-12-18T07_43_14_00",
+      "timestamp": "2026-12-18T07:43:14.008Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Hawaii Real Estate Loan Document Archive",
+      "title": "medusalocker claimed Hawaii Real Estate Loan Document Archive (Financial Services)"
+    },
+    {
+      "id": "rmw-medusalocker-BSP_Equity_Trade_Documents-2026-12-18T07_42_39_709154_00_00",
+      "timestamp": "2026-12-18T07:42:39.709Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "BSP Equity Trade Documents",
+      "title": "medusalocker claimed BSP Equity Trade Documents (Financial Services)"
+    },
+    {
+      "id": "rmw-medusalocker-IT_Infrastructure_Monitoring_Archive-2026-12-18T07_42_09_074746",
+      "timestamp": "2026-12-18T07:42:09.074Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "IT Infrastructure Monitoring Archive",
+      "title": "medusalocker claimed IT Infrastructure Monitoring Archive (Technology)"
+    },
+    {
+      "id": "rmw-medusalocker-File_server_document_dump-2026-12-18T07_41_35_221074_00_00",
+      "timestamp": "2026-12-18T07:41:35.221Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "File server document dump",
+      "title": "medusalocker claimed File server document dump (Not Found)"
+    },
+    {
+      "id": "rmw-medusalocker-Ibercaja_Banco_S_A-2026-12-18T07_30_47_745507_00_00",
+      "timestamp": "2026-12-18T07:30:47.745Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "ES",
+      "indicator": "Ibercaja Banco S.A",
+      "title": "medusalocker claimed Ibercaja Banco S.A (Financial Services)"
+    }
+  ]
+}
