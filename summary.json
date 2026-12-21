@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T23:16:29.893Z",
+  "updatedAt": "2026-12-21T04:57:25.868Z",
   "counts": {
     "h24": 118,
-    "d7": 177,
-    "d30": 193
+    "d7": 179,
+    "d30": 195
   },
   "byCategory24h": {
-    "SCAN": 100,
-    "RMW": 18
+    "RMW": 18,
+    "SCAN": 100
   },
   "topSources24h": [
     [
@@ -20,6 +20,17 @@
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-N0n-Company__405-2026-12-21T00_54_54_773969_00_00",
+      "timestamp": "2026-12-21T00:54:54.773Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Company #405",
+      "title": "N0n claimed Company #405 (Not Found)"
+    },
     {
       "id": "dshield-91.191.209.198-2026-12-20T23",
       "timestamp": "2026-12-20T23:16:29.893Z",
@@ -296,6 +307,17 @@
       "title": "Active scanner 167.94.145.18 (3968 reports)"
     },
     {
+      "id": "rmw-rhysida-Somerset_Academy_of_Las_Vegas__Las_Vegas__Nevada-2026-12-20T21_55_06",
+      "timestamp": "2026-12-20T21:55:06.947Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
+      "title": "rhysida claimed Somerset Academy of Las Vegas, Las Vegas, Nevada (Education)"
+    },
+    {
       "id": "dshield-91.191.209.198-2026-12-20T19",
       "timestamp": "2026-12-20T19:11:05.697Z",
       "category": "SCAN",
@@ -547,28 +569,6 @@
       "dst_cc": "NL",
       "indicator": "167.94.145.26",
       "title": "Active scanner 167.94.145.26 (3986 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.17-2026-12-20T19",
-      "timestamp": "2026-12-20T19:11:05.697Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "167.94.145.17",
-      "title": "Active scanner 167.94.145.17 (3984 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.18-2026-12-20T19",
-      "timestamp": "2026-12-20T19:11:05.697Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "167.94.145.18",
-      "title": "Active scanner 167.94.145.18 (3968 reports)"
     }
   ]
 }
