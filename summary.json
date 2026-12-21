@@ -1,25 +1,146 @@
 {
-  "updatedAt": "2026-12-21T12:50:57.342Z",
+  "updatedAt": "2026-12-21T21:35:46.892Z",
   "counts": {
-    "h24": 110,
-    "d7": 201,
-    "d30": 217
+    "h24": 60,
+    "d7": 212,
+    "d30": 228
   },
   "byCategory24h": {
     "RMW": 35,
-    "SCAN": 75
+    "SCAN": 25
   },
   "topSources24h": [
     [
-      "CN",
-      75
-    ],
-    [
       "RU",
       35
+    ],
+    [
+      "CN",
+      25
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-Global_Secret_Group-Palomar_Technologies-2026-12-21T15_56_47_963598_00_00",
+      "timestamp": "2026-12-21T15:56:47.963Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Palomar Technologies",
+      "title": "Global Secret Group claimed Palomar Technologies (Technology)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-adpconsulting_com-2026-12-21T15_52_40_726144_00_00",
+      "timestamp": "2026-12-21T15:52:40.726Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "adpconsulting.com",
+      "title": "2027 Dataleaks claimed adpconsulting.com (Professional Services)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-aerzen_com-2026-12-21T15_52_06_042115_00_00",
+      "timestamp": "2026-12-21T15:52:06.042Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "DE",
+      "indicator": "aerzen.com",
+      "title": "2027 Dataleaks claimed aerzen.com (Manufacturing)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-apdglobal_com-2026-12-21T15_51_32_337105_00_00",
+      "timestamp": "2026-12-21T15:51:32.337Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "apdglobal.com",
+      "title": "2027 Dataleaks claimed apdglobal.com (Professional Services)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-aspect-studios_com-2026-12-21T15_50_57_737922_00_00",
+      "timestamp": "2026-12-21T15:50:57.737Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "aspect-studios.com",
+      "title": "2027 Dataleaks claimed aspect-studios.com (Technology)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-avancecro_com-2026-12-21T15_50_22_682247_00_00",
+      "timestamp": "2026-12-21T15:50:22.682Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CR",
+      "indicator": "avancecro.com",
+      "title": "2027 Dataleaks claimed avancecro.com (Professional Services)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-accace_com-2026-12-21T15_20_30_524899_00_00",
+      "timestamp": "2026-12-21T15:20:30.524Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "DE",
+      "indicator": "accace.com",
+      "title": "2027 Dataleaks claimed accace.com (Professional Services)"
+    },
+    {
+      "id": "rmw-safepay-apple_com-2026-12-21T14_47_50_030715_00_00",
+      "timestamp": "2026-12-21T14:47:50.030Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "apple.com",
+      "title": "safepay claimed apple.com (Technology)"
+    },
+    {
+      "id": "rmw-moneymessage-Punjab_Milk_Foods-2026-12-21T13_41_35_592288_00_00",
+      "timestamp": "2026-12-21T13:41:35.592Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IN",
+      "indicator": "Punjab Milk Foods",
+      "title": "moneymessage claimed Punjab Milk Foods (Agriculture and Food Production)"
+    },
+    {
+      "id": "rmw-moneymessage-m5_Marketing_Communications-2026-12-21T13_41_00_793379_00_00",
+      "timestamp": "2026-12-21T13:41:00.793Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "m5 Marketing Communications",
+      "title": "moneymessage claimed m5 Marketing Communications (Professional Services)"
+    },
+    {
+      "id": "rmw-rhysida-Running_Creek_Casino-2026-12-21T09_44_45_851961_00_00",
+      "timestamp": "2026-12-21T09:44:45.851Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Running Creek Casino",
+      "title": "rhysida claimed Running Creek Casino (Hospitality)"
+    },
     {
       "id": "rmw-spacebears-Royal_Boskalis_B_V___Origin__SDJ_Design_Engineering_Limited_-2026",
       "timestamp": "2026-12-21T08:45:37.113Z",
@@ -448,127 +569,6 @@
       "dst_cc": "AU",
       "indicator": "167.94.145.30",
       "title": "Active scanner 167.94.145.30 (4055 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.31-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "167.94.145.31",
-      "title": "Active scanner 167.94.145.31 (4046 reports)"
-    },
-    {
-      "id": "dshield-93.174.95.106-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "93.174.95.106",
-      "title": "Active scanner 93.174.95.106 (4044 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.20-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "167.94.145.20",
-      "title": "Active scanner 167.94.145.20 (4038 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.22-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "GB",
-      "indicator": "167.94.145.22",
-      "title": "Active scanner 167.94.145.22 (4034 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.23-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "167.94.145.23",
-      "title": "Active scanner 167.94.145.23 (4031 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.21-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "167.94.145.21",
-      "title": "Active scanner 167.94.145.21 (3996 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.26-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "167.94.145.26",
-      "title": "Active scanner 167.94.145.26 (3986 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.17-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "167.94.145.17",
-      "title": "Active scanner 167.94.145.17 (3984 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.18-2026-12-20T23",
-      "timestamp": "2026-12-20T23:16:29.893Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "167.94.145.18",
-      "title": "Active scanner 167.94.145.18 (3968 reports)"
-    },
-    {
-      "id": "rmw-rhysida-Somerset_Academy_of_Las_Vegas__Las_Vegas__Nevada-2026-12-20T21_55_06",
-      "timestamp": "2026-12-20T21:55:06.947Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
-      "title": "rhysida claimed Somerset Academy of Las Vegas, Las Vegas, Nevada (Education)"
-    },
-    {
-      "id": "dshield-91.191.209.198-2026-12-20T19",
-      "timestamp": "2026-12-20T19:11:05.697Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "91.191.209.198",
-      "title": "Active scanner 91.191.209.198 (8153 reports)"
     }
   ]
 }
