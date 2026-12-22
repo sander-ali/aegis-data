@@ -1,4 +1,6 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+rmw-Aoqin-Dragasur_C_A-2026-12-22T14_20_42_290996_00_00,2026-12-22T14:20:42.290Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,VE,Dragasur C.A,Aoqin claimed Dragasur C.A (Other)
+rmw-incransom-Premier_Medical_Laboratory__Inc-2026-12-22T13_45_55_500712_00_00,2026-12-22T13:45:55.500Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,"Premier Medical Laboratory, Inc","incransom claimed Premier Medical Laboratory, Inc (Healthcare)"
 dshield-91.191.209.198-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,91.191.209.198,Active scanner 91.191.209.198 (8153 reports)
 dshield-185.94.111.1-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,DE,185.94.111.1,Active scanner 185.94.111.1 (7310 reports)
 dshield-74.50.61.103-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,74.50.61.103,Active scanner 74.50.61.103 (5888 reports)
@@ -24,6 +26,9 @@ dshield-167.94.145.21-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,M
 dshield-167.94.145.26-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,167.94.145.26,Active scanner 167.94.145.26 (3986 reports)
 dshield-167.94.145.17-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,SG,167.94.145.17,Active scanner 167.94.145.17 (3984 reports)
 dshield-167.94.145.18-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,JP,167.94.145.18,Active scanner 167.94.145.18 (3968 reports)
+rmw-morpheus-Bay_Area_Community_Health-2026-12-22T09_17_01_309191_00_00,2026-12-22T09:17:01.309Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Bay Area Community Health,morpheus claimed Bay Area Community Health (Healthcare)
+rmw-RunSomeWares-Anderson_Industrial_Engines_Co___Inc_-2026-12-22T08_58_32_83781,2026-12-22T08:58:32.837Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,"Anderson Industrial Engines Co., Inc.","RunSomeWares claimed Anderson Industrial Engines Co., Inc. (Manufacturing)"
+rmw-rhysida-DOMAR_Construction___Development_Ltd__Yehud__Israel-2026-12-22T08_44,2026-12-22T08:44:25.099Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,IL,"DOMAR Construction & Development Ltd, Yehud, Israel","rhysida claimed DOMAR Construction & Development Ltd, Yehud, Israel (Manufacturing)"
 rmw-Spirals-MediCard___AIA-2026-12-22T04_00_53_371205_00_00,2026-12-22T04:00:53.371Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,PH,MediCard | AIA,Spirals claimed MediCard | AIA (Healthcare)
 rmw-spacebears-Hallmark_Luxury_Care_Homes-2026-12-22T03_19_30_890591_00_00,2026-12-22T03:19:30.890Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,GB,Hallmark Luxury Care Homes,spacebears claimed Hallmark Luxury Care Homes (Healthcare)
 rmw-spacebears-Athena_Care_Homes__UK__Limited-2026-12-22T03_18_51_627466_00_00,2026-12-22T03:18:51.627Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,GB,Athena Care Homes (UK) Limited,spacebears claimed Athena Care Homes (UK) Limited (Healthcare)

@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-22T11:14:22.333Z",
+  "updatedAt": "2026-12-22T19:00:19.221Z",
   "counts": {
-    "h24": 67,
-    "d7": 269,
-    "d30": 285
+    "h24": 52,
+    "d7": 274,
+    "d30": 290
   },
   "byCategory24h": {
-    "SCAN": 25,
-    "RMW": 42
+    "RMW": 27,
+    "SCAN": 25
   },
   "topSources24h": [
     [
       "RU",
-      42
+      27
     ],
     [
       "CN",
@@ -20,6 +20,28 @@
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-Aoqin-Dragasur_C_A-2026-12-22T14_20_42_290996_00_00",
+      "timestamp": "2026-12-22T14:20:42.290Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "VE",
+      "indicator": "Dragasur C.A",
+      "title": "Aoqin claimed Dragasur C.A (Other)"
+    },
+    {
+      "id": "rmw-incransom-Premier_Medical_Laboratory__Inc-2026-12-22T13_45_55_500712_00_00",
+      "timestamp": "2026-12-22T13:45:55.500Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Premier Medical Laboratory, Inc",
+      "title": "incransom claimed Premier Medical Laboratory, Inc (Healthcare)"
+    },
     {
       "id": "dshield-91.191.209.198-2026-12-22T11",
       "timestamp": "2026-12-22T11:14:22.333Z",
@@ -296,6 +318,39 @@
       "title": "Active scanner 167.94.145.18 (3968 reports)"
     },
     {
+      "id": "rmw-morpheus-Bay_Area_Community_Health-2026-12-22T09_17_01_309191_00_00",
+      "timestamp": "2026-12-22T09:17:01.309Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Bay Area Community Health",
+      "title": "morpheus claimed Bay Area Community Health (Healthcare)"
+    },
+    {
+      "id": "rmw-RunSomeWares-Anderson_Industrial_Engines_Co___Inc_-2026-12-22T08_58_32_83781",
+      "timestamp": "2026-12-22T08:58:32.837Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Anderson Industrial Engines Co., Inc.",
+      "title": "RunSomeWares claimed Anderson Industrial Engines Co., Inc. (Manufacturing)"
+    },
+    {
+      "id": "rmw-rhysida-DOMAR_Construction___Development_Ltd__Yehud__Israel-2026-12-22T08_44",
+      "timestamp": "2026-12-22T08:44:25.099Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IL",
+      "indicator": "DOMAR Construction & Development Ltd, Yehud, Israel",
+      "title": "rhysida claimed DOMAR Construction & Development Ltd, Yehud, Israel (Manufacturing)"
+    },
+    {
       "id": "rmw-Spirals-MediCard___AIA-2026-12-22T04_00_53_371205_00_00",
       "timestamp": "2026-12-22T04:00:53.371Z",
       "category": "RMW",
@@ -514,61 +569,6 @@
       "dst_cc": "US",
       "indicator": "Spring Run Golf Club",
       "title": "Aoqin claimed Spring Run Golf Club (Hospitality)"
-    },
-    {
-      "id": "rmw-Aoqin-AHCC-2026-12-21T19_20_56_077369_00_00",
-      "timestamp": "2026-12-21T19:20:56.077Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "AHCC",
-      "title": "Aoqin claimed AHCC (Healthcare)"
-    },
-    {
-      "id": "rmw-rhysida-ClaimLion_Law-2026-12-21T19_16_10_431473_00_00",
-      "timestamp": "2026-12-21T19:16:10.431Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "ClaimLion Law",
-      "title": "rhysida claimed ClaimLion Law (Professional Services)"
-    },
-    {
-      "id": "rmw-2027_Dataleaks-polo_works-2026-12-21T18_55_55_203523_00_00",
-      "timestamp": "2026-12-21T18:55:55.203Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "polo.works",
-      "title": "2027 Dataleaks claimed polo.works (Technology)"
-    },
-    {
-      "id": "rmw-2027_Dataleaks-sanatorium-kilchberg_ch-2026-12-21T18_55_21_620902_00_00",
-      "timestamp": "2026-12-21T18:55:21.620Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CH",
-      "indicator": "sanatorium-kilchberg.ch",
-      "title": "2027 Dataleaks claimed sanatorium-kilchberg.ch (Healthcare)"
-    },
-    {
-      "id": "rmw-2027_Dataleaks-securex_be-2026-12-21T18_54_48_394007_00_00",
-      "timestamp": "2026-12-21T18:54:48.394Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "BE",
-      "indicator": "securex.be",
-      "title": "2027 Dataleaks claimed securex.be (Technology)"
     }
   ]
 }
