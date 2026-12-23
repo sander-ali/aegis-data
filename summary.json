@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-22T19:00:19.221Z",
+  "updatedAt": "2026-12-23T00:16:01.828Z",
   "counts": {
-    "h24": 52,
-    "d7": 274,
-    "d30": 290
+    "h24": 53,
+    "d7": 290,
+    "d30": 306
   },
   "byCategory24h": {
-    "RMW": 27,
+    "RMW": 28,
     "SCAN": 25
   },
   "topSources24h": [
     [
       "RU",
-      27
+      28
     ],
     [
       "CN",
@@ -20,6 +20,182 @@
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-safepay-alfagroup_it-2026-12-22T20_09_19_790880_00_00",
+      "timestamp": "2026-12-22T20:09:19.790Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IT",
+      "indicator": "alfagroup.it",
+      "title": "safepay claimed alfagroup.it (Other)"
+    },
+    {
+      "id": "rmw-safepay-comarcadelaranda_com-2026-12-22T20_08_47_255002_00_00",
+      "timestamp": "2026-12-22T20:08:47.255Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "ES",
+      "indicator": "comarcadelaranda.com",
+      "title": "safepay claimed comarcadelaranda.com (Agriculture and Food Production)"
+    },
+    {
+      "id": "rmw-safepay-grobotics_eu-2026-12-22T20_08_14_293142_00_00",
+      "timestamp": "2026-12-22T20:08:14.293Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "GR",
+      "indicator": "grobotics.eu",
+      "title": "safepay claimed grobotics.eu (Manufacturing)"
+    },
+    {
+      "id": "rmw-safepay-habitat_org-2026-12-22T20_07_41_468281_00_00",
+      "timestamp": "2026-12-22T20:07:41.468Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "habitat.org",
+      "title": "safepay claimed habitat.org (Other)"
+    },
+    {
+      "id": "rmw-safepay-mfrc_org-2026-12-22T20_07_08_816600_00_00",
+      "timestamp": "2026-12-22T20:07:08.816Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CA",
+      "indicator": "mfrc.org",
+      "title": "safepay claimed mfrc.org (Professional Services)"
+    },
+    {
+      "id": "rmw-safepay-distrihb_com_co-2026-12-22T20_06_36_341956_00_00",
+      "timestamp": "2026-12-22T20:06:36.341Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CO",
+      "indicator": "distrihb.com.co",
+      "title": "safepay claimed distrihb.com.co (Retail & E-Commerce)"
+    },
+    {
+      "id": "rmw-safepay-tsbtrans_com-2026-12-22T20_06_03_883869_00_00",
+      "timestamp": "2026-12-22T20:06:03.883Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "ES",
+      "indicator": "tsbtrans.com",
+      "title": "safepay claimed tsbtrans.com (Transportation)"
+    },
+    {
+      "id": "rmw-safepay-bp-sinopec_com_sg-2026-12-22T20_05_30_613636_00_00",
+      "timestamp": "2026-12-22T20:05:30.613Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "SG",
+      "indicator": "bp-sinopec.com.sg",
+      "title": "safepay claimed bp-sinopec.com.sg (Energy & Utilities)"
+    },
+    {
+      "id": "rmw-Whitearmor-JBAConsulting__JBA_Group_-2026-12-22T19_52_49_488350_00_00",
+      "timestamp": "2026-12-22T19:52:49.488Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "GB",
+      "indicator": "JBAConsulting (JBA Group)",
+      "title": "Whitearmor claimed JBAConsulting (JBA Group) (Professional Services)"
+    },
+    {
+      "id": "rmw-Global_Secret_Group-Blauer-2026-12-22T18_54_24_278929_00_00",
+      "timestamp": "2026-12-22T18:54:24.278Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blauer",
+      "title": "Global Secret Group claimed Blauer (Manufacturing)"
+    },
+    {
+      "id": "rmw-Global_Secret_Group-The_Northwest_Group__LLC-2026-12-22T18_53_16_565821_00_0",
+      "timestamp": "2026-12-22T18:53:16.565Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "The Northwest Group, LLC",
+      "title": "Global Secret Group claimed The Northwest Group, LLC (Other)"
+    },
+    {
+      "id": "rmw-play-RCO_Services-2026-12-22T17_41_26_612233_00_00",
+      "timestamp": "2026-12-22T17:41:26.612Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "RCO Services",
+      "title": "play claimed RCO Services (Professional Services)"
+    },
+    {
+      "id": "rmw-play-HE_Profilcenter-2026-12-22T17_40_52_641990_00_00",
+      "timestamp": "2026-12-22T17:40:52.641Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "DE",
+      "indicator": "HE Profilcenter",
+      "title": "play claimed HE Profilcenter (Manufacturing)"
+    },
+    {
+      "id": "rmw-play-Oralhome-2026-12-22T17_40_17_850129_00_00",
+      "timestamp": "2026-12-22T17:40:17.850Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CO",
+      "indicator": "Oralhome",
+      "title": "play claimed Oralhome (Healthcare)"
+    },
+    {
+      "id": "rmw-Aoqin-Pollak_Food___Medical_Distributors-2026-12-22T16_50_52_285780_00_00",
+      "timestamp": "2026-12-22T16:50:52.285Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Pollak Food & Medical Distributors",
+      "title": "Aoqin claimed Pollak Food & Medical Distributors (Agriculture and Food Production)"
+    },
+    {
+      "id": "rmw-incransom-douglascounty-ne_gov-2026-12-22T15_11_06_996609_00_00",
+      "timestamp": "2026-12-22T15:11:06.996Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "douglascounty-ne.gov",
+      "title": "incransom claimed douglascounty-ne.gov (Government & Defense)"
+    },
     {
       "id": "rmw-Aoqin-Dragasur_C_A-2026-12-22T14_20_42_290996_00_00",
       "timestamp": "2026-12-22T14:20:42.290Z",
@@ -393,182 +569,6 @@
       "dst_cc": "MY",
       "indicator": "L & Co PLT",
       "title": "incransom claimed L & Co PLT (Not Found)"
-    },
-    {
-      "id": "rmw-Redwire-Medcare-2026-12-22T03_01_19_889763_00_00",
-      "timestamp": "2026-12-22T03:01:19.889Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "AE",
-      "indicator": "Medcare",
-      "title": "Redwire claimed Medcare (Healthcare)"
-    },
-    {
-      "id": "rmw-Redwire-Crowell___Moring-2026-12-22T03_00_43_236506_00_00",
-      "timestamp": "2026-12-22T03:00:43.236Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Crowell & Moring",
-      "title": "Redwire claimed Crowell & Moring (Professional Services)"
-    },
-    {
-      "id": "rmw-OBSOFT-Company__9-2026-12-22T02_54_54_114524_00_00",
-      "timestamp": "2026-12-22T02:54:54.114Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #9",
-      "title": "OBSOFT claimed Company #9 (Not Found)"
-    },
-    {
-      "id": "rmw-Vortex-TAKKION-2026-12-21T22_36_19_272271_00_00",
-      "timestamp": "2026-12-21T22:36:19.272Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "TAKKION",
-      "title": "Vortex claimed TAKKION (Not Found)"
-    },
-    {
-      "id": "rmw-Vortex-Castle_Biosciences__Inc_-2026-12-21T22_35_46_022981_00_00",
-      "timestamp": "2026-12-21T22:35:46.022Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Castle Biosciences, Inc.",
-      "title": "Vortex claimed Castle Biosciences, Inc. (Healthcare)"
-    },
-    {
-      "id": "rmw-Dark_Project-Pioneer_Drive_Baptist_Church-2026-12-21T22_21_33_681058_00_00",
-      "timestamp": "2026-12-21T22:21:33.681Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Pioneer Drive Baptist Church",
-      "title": "Dark Project claimed Pioneer Drive Baptist Church (Other)"
-    },
-    {
-      "id": "rmw-spacebears-INTERLAB_S_A_-2026-12-21T21_59_58_711395_00_00",
-      "timestamp": "2026-12-21T21:59:58.711Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "EC",
-      "indicator": "INTERLAB S.A.",
-      "title": "spacebears claimed INTERLAB S.A. (Manufacturing)"
-    },
-    {
-      "id": "rmw-spacebears-Ravi_Autos_Sundar__Pvt__Ltd-2026-12-21T21_59_16_216127_00_00",
-      "timestamp": "2026-12-21T21:59:16.216Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "LK",
-      "indicator": "Ravi Autos Sundar (Pvt) Ltd",
-      "title": "spacebears claimed Ravi Autos Sundar (Pvt) Ltd (Transportation)"
-    },
-    {
-      "id": "rmw-Global_Secret_Group-PEACE__Inc_-2026-12-21T21_27_31_382622_00_00",
-      "timestamp": "2026-12-21T21:27:31.382Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "PEACE, Inc.",
-      "title": "Global Secret Group claimed PEACE, Inc. (Not Found)"
-    },
-    {
-      "id": "rmw-Global_Secret_Group-Tennsco_LLC-2026-12-21T21_26_22_308117_00_00",
-      "timestamp": "2026-12-21T21:26:22.308Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Tennsco LLC",
-      "title": "Global Secret Group claimed Tennsco LLC (Manufacturing)"
-    },
-    {
-      "id": "rmw-Dark_Project-Totowa_Public_Schools-2026-12-21T21_23_00_386835_00_00",
-      "timestamp": "2026-12-21T21:23:00.386Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Totowa Public Schools",
-      "title": "Dark Project claimed Totowa Public Schools (Education)"
-    },
-    {
-      "id": "rmw-Dark_Project-Casa_Pacifica-2026-12-21T21_22_19_007690_00_00",
-      "timestamp": "2026-12-21T21:22:19.007Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Casa Pacifica",
-      "title": "Dark Project claimed Casa Pacifica (Hospitality)"
-    },
-    {
-      "id": "rmw-Dark_Project-Premier_Care_Dental_Management___Dental_365-2026-12-21T21_21_36",
-      "timestamp": "2026-12-21T21:21:36.428Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Premier Care Dental Management & Dental 365",
-      "title": "Dark Project claimed Premier Care Dental Management & Dental 365 (Healthcare)"
-    },
-    {
-      "id": "rmw-Dark_Project-Dagmar_Wensink_Physio___Training-2026-12-21T20_21_33_964842_00_",
-      "timestamp": "2026-12-21T20:21:33.964Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Dagmar Wensink Physio & Training",
-      "title": "Dark Project claimed Dagmar Wensink Physio & Training (Healthcare)"
-    },
-    {
-      "id": "rmw-interlock-Stillman_Law_Office-2026-12-21T19_46_02_898767_00_00",
-      "timestamp": "2026-12-21T19:46:02.898Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Stillman Law Office",
-      "title": "interlock claimed Stillman Law Office (Professional Services)"
-    },
-    {
-      "id": "rmw-Aoqin-Spring_Run_Golf_Club-2026-12-21T19_21_31_956156_00_00",
-      "timestamp": "2026-12-21T19:21:31.956Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Spring Run Golf Club",
-      "title": "Aoqin claimed Spring Run Golf Club (Hospitality)"
     }
   ]
 }

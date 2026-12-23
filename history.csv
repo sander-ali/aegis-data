@@ -1,4 +1,20 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+rmw-safepay-alfagroup_it-2026-12-22T20_09_19_790880_00_00,2026-12-22T20:09:19.790Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,IT,alfagroup.it,safepay claimed alfagroup.it (Other)
+rmw-safepay-comarcadelaranda_com-2026-12-22T20_08_47_255002_00_00,2026-12-22T20:08:47.255Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,ES,comarcadelaranda.com,safepay claimed comarcadelaranda.com (Agriculture and Food Production)
+rmw-safepay-grobotics_eu-2026-12-22T20_08_14_293142_00_00,2026-12-22T20:08:14.293Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,GR,grobotics.eu,safepay claimed grobotics.eu (Manufacturing)
+rmw-safepay-habitat_org-2026-12-22T20_07_41_468281_00_00,2026-12-22T20:07:41.468Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,habitat.org,safepay claimed habitat.org (Other)
+rmw-safepay-mfrc_org-2026-12-22T20_07_08_816600_00_00,2026-12-22T20:07:08.816Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,CA,mfrc.org,safepay claimed mfrc.org (Professional Services)
+rmw-safepay-distrihb_com_co-2026-12-22T20_06_36_341956_00_00,2026-12-22T20:06:36.341Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,CO,distrihb.com.co,safepay claimed distrihb.com.co (Retail & E-Commerce)
+rmw-safepay-tsbtrans_com-2026-12-22T20_06_03_883869_00_00,2026-12-22T20:06:03.883Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,ES,tsbtrans.com,safepay claimed tsbtrans.com (Transportation)
+rmw-safepay-bp-sinopec_com_sg-2026-12-22T20_05_30_613636_00_00,2026-12-22T20:05:30.613Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,SG,bp-sinopec.com.sg,safepay claimed bp-sinopec.com.sg (Energy & Utilities)
+rmw-Whitearmor-JBAConsulting__JBA_Group_-2026-12-22T19_52_49_488350_00_00,2026-12-22T19:52:49.488Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,GB,JBAConsulting (JBA Group),Whitearmor claimed JBAConsulting (JBA Group) (Professional Services)
+rmw-Global_Secret_Group-Blauer-2026-12-22T18_54_24_278929_00_00,2026-12-22T18:54:24.278Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blauer,Global Secret Group claimed Blauer (Manufacturing)
+rmw-Global_Secret_Group-The_Northwest_Group__LLC-2026-12-22T18_53_16_565821_00_0,2026-12-22T18:53:16.565Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,"The Northwest Group, LLC","Global Secret Group claimed The Northwest Group, LLC (Other)"
+rmw-play-RCO_Services-2026-12-22T17_41_26_612233_00_00,2026-12-22T17:41:26.612Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,RCO Services,play claimed RCO Services (Professional Services)
+rmw-play-HE_Profilcenter-2026-12-22T17_40_52_641990_00_00,2026-12-22T17:40:52.641Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,DE,HE Profilcenter,play claimed HE Profilcenter (Manufacturing)
+rmw-play-Oralhome-2026-12-22T17_40_17_850129_00_00,2026-12-22T17:40:17.850Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,CO,Oralhome,play claimed Oralhome (Healthcare)
+rmw-Aoqin-Pollak_Food___Medical_Distributors-2026-12-22T16_50_52_285780_00_00,2026-12-22T16:50:52.285Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Pollak Food & Medical Distributors,Aoqin claimed Pollak Food & Medical Distributors (Agriculture and Food Production)
+rmw-incransom-douglascounty-ne_gov-2026-12-22T15_11_06_996609_00_00,2026-12-22T15:11:06.996Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,douglascounty-ne.gov,incransom claimed douglascounty-ne.gov (Government & Defense)
 rmw-Aoqin-Dragasur_C_A-2026-12-22T14_20_42_290996_00_00,2026-12-22T14:20:42.290Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,VE,Dragasur C.A,Aoqin claimed Dragasur C.A (Other)
 rmw-incransom-Premier_Medical_Laboratory__Inc-2026-12-22T13_45_55_500712_00_00,2026-12-22T13:45:55.500Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,"Premier Medical Laboratory, Inc","incransom claimed Premier Medical Laboratory, Inc (Healthcare)"
 dshield-91.191.209.198-2026-12-22T11,2026-12-22T11:14:22.333Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,91.191.209.198,Active scanner 91.191.209.198 (8153 reports)
