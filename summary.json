@@ -1,25 +1,47 @@
 {
-  "updatedAt": "2026-12-24T08:34:59.038Z",
+  "updatedAt": "2026-12-24T16:15:55.404Z",
   "counts": {
-    "h24": 91,
-    "d7": 428,
-    "d30": 444
+    "h24": 58,
+    "d7": 430,
+    "d30": 446
   },
   "byCategory24h": {
-    "RMW": 41,
-    "SCAN": 50
+    "RMW": 33,
+    "SCAN": 25
   },
   "topSources24h": [
     [
-      "CN",
-      50
+      "RU",
+      33
     ],
     [
-      "RU",
-      41
+      "CN",
+      25
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-abyss-Community_Resource_Project-2026-12-24T10_27_59_142791_00_00",
+      "timestamp": "2026-12-24T10:27:59.142Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Community Resource Project",
+      "title": "abyss claimed Community Resource Project (Healthcare)"
+    },
+    {
+      "id": "rmw-OBSOFT-Company__10-2026-12-24T08_53_07_126407_00_00",
+      "timestamp": "2026-12-24T08:53:07.126Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "KR",
+      "indicator": "Company #10",
+      "title": "OBSOFT claimed Company #10 (Not Found)"
+    },
     {
       "id": "rmw-everest-Lancer_Insurance-2026-12-24T03_35_28_302195_00_00",
       "timestamp": "2026-12-24T03:35:28.302Z",
@@ -547,28 +569,6 @@
       "dst_cc": "ES",
       "indicator": "Pelayo Seguros",
       "title": "TakeOver claimed Pelayo Seguros (Financial Services)"
-    },
-    {
-      "id": "rmw-interlock-ATICO-Fakhreldin_Group-2026-12-23T19_32_27_946718_00_00",
-      "timestamp": "2026-12-23T19:32:27.946Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "JO",
-      "indicator": "ATICO-Fakhreldin Group",
-      "title": "interlock claimed ATICO-Fakhreldin Group (Other)"
-    },
-    {
-      "id": "rmw-N0n-Fowler_Financial_Group-2026-12-23T18_34_44_506810_00_00",
-      "timestamp": "2026-12-23T18:34:44.506Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CA",
-      "indicator": "Fowler Financial Group",
-      "title": "N0n claimed Fowler Financial Group (Financial Services)"
     }
   ]
 }

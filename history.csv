@@ -1,4 +1,6 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+rmw-abyss-Community_Resource_Project-2026-12-24T10_27_59_142791_00_00,2026-12-24T10:27:59.142Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Community Resource Project,abyss claimed Community Resource Project (Healthcare)
+rmw-OBSOFT-Company__10-2026-12-24T08_53_07_126407_00_00,2026-12-24T08:53:07.126Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,KR,Company #10,OBSOFT claimed Company #10 (Not Found)
 rmw-everest-Lancer_Insurance-2026-12-24T03_35_28_302195_00_00,2026-12-24T03:35:28.302Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Lancer Insurance,everest claimed Lancer Insurance (Financial Services)
 rmw-everest-Department_of_Environmental_Protection-2026-12-24T03_34_52_842617_00,2026-12-24T03:34:52.842Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Department of Environmental Protection,everest claimed Department of Environmental Protection (Government & Defense)
 rmw-everest-CNC_Catastrophe___National_Claims-2026-12-24T01_47_42_909345_00_00,2026-12-24T01:47:42.909Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,CNC Catastrophe & National Claims,everest claimed CNC Catastrophe & National Claims (Financial Services)
