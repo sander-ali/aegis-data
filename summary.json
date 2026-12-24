@@ -1,25 +1,223 @@
 {
-  "updatedAt": "2026-12-24T01:16:13.935Z",
+  "updatedAt": "2026-12-24T08:34:59.038Z",
   "counts": {
-    "h24": 100,
-    "d7": 410,
-    "d30": 426
+    "h24": 91,
+    "d7": 428,
+    "d30": 444
   },
   "byCategory24h": {
-    "RMW": 25,
-    "SCAN": 75
+    "RMW": 41,
+    "SCAN": 50
   },
   "topSources24h": [
     [
       "CN",
-      75
+      50
     ],
     [
       "RU",
-      25
+      41
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-everest-Lancer_Insurance-2026-12-24T03_35_28_302195_00_00",
+      "timestamp": "2026-12-24T03:35:28.302Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Lancer Insurance",
+      "title": "everest claimed Lancer Insurance (Financial Services)"
+    },
+    {
+      "id": "rmw-everest-Department_of_Environmental_Protection-2026-12-24T03_34_52_842617_00",
+      "timestamp": "2026-12-24T03:34:52.842Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Department of Environmental Protection",
+      "title": "everest claimed Department of Environmental Protection (Government & Defense)"
+    },
+    {
+      "id": "rmw-everest-CNC_Catastrophe___National_Claims-2026-12-24T01_47_42_909345_00_00",
+      "timestamp": "2026-12-24T01:47:42.909Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "CNC Catastrophe & National Claims",
+      "title": "everest claimed CNC Catastrophe & National Claims (Financial Services)"
+    },
+    {
+      "id": "rmw-everest-COMPEX-2026-12-24T01_47_06_174309_00_00",
+      "timestamp": "2026-12-24T01:47:06.174Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "COMPEX",
+      "title": "everest claimed COMPEX (Not Found)"
+    },
+    {
+      "id": "rmw-everest-MCMC-2026-12-24T01_46_29_118586_00_00",
+      "timestamp": "2026-12-24T01:46:29.118Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "MY",
+      "indicator": "MCMC",
+      "title": "everest claimed MCMC (Other)"
+    },
+    {
+      "id": "rmw-everest-Bordas___Bordas-2026-12-24T01_45_52_656483_00_00",
+      "timestamp": "2026-12-24T01:45:52.656Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Bordas & Bordas",
+      "title": "everest claimed Bordas & Bordas (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Reddy_Neumann_Brown_PC-2026-12-24T01_45_16_803561_00_00",
+      "timestamp": "2026-12-24T01:45:16.803Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Reddy Neumann Brown PC",
+      "title": "everest claimed Reddy Neumann Brown PC (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Pacific_Coast_Title_Company-2026-12-24T01_44_39_447539_00_00",
+      "timestamp": "2026-12-24T01:44:39.447Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Pacific Coast Title Company",
+      "title": "everest claimed Pacific Coast Title Company (Financial Services)"
+    },
+    {
+      "id": "rmw-everest-Southern_Oak_Insurance-2026-12-24T01_44_02_407920_00_00",
+      "timestamp": "2026-12-24T01:44:02.407Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Southern Oak Insurance",
+      "title": "everest claimed Southern Oak Insurance (Financial Services)"
+    },
+    {
+      "id": "rmw-everest-Column_Case_Management-2026-12-24T01_43_24_796033_00_00",
+      "timestamp": "2026-12-24T01:43:24.796Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Column Case Management",
+      "title": "everest claimed Column Case Management (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Answering_Legal-2026-12-24T01_42_48_784194_00_00",
+      "timestamp": "2026-12-24T01:42:48.784Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Answering Legal",
+      "title": "everest claimed Answering Legal (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Benincasa_Law_Firm-2026-12-24T01_42_11_658746_00_00",
+      "timestamp": "2026-12-24T01:42:11.658Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Benincasa Law Firm",
+      "title": "everest claimed Benincasa Law Firm (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Hankins_Eastup_Deaton_Tonn_Seay___Scarborough-2026-12-24T01_41_34_80",
+      "timestamp": "2026-12-24T01:41:34.804Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Hankins Eastup Deaton Tonn Seay & Scarborough",
+      "title": "everest claimed Hankins Eastup Deaton Tonn Seay & Scarborough (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Esquire_Deposition_Solutions-2026-12-24T01_40_58_570521_00_00",
+      "timestamp": "2026-12-24T01:40:58.570Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Esquire Deposition Solutions",
+      "title": "everest claimed Esquire Deposition Solutions (Professional Services)"
+    },
+    {
+      "id": "rmw-everest-Biomedical_Equipment-2026-12-24T01_40_21_635183_00_00",
+      "timestamp": "2026-12-24T01:40:21.635Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Biomedical Equipment",
+      "title": "everest claimed Biomedical Equipment (Healthcare)"
+    },
+    {
+      "id": "rmw-everest-Raines_Feldman_Littrell_LLP-2026-12-24T01_39_43_998150_00_00",
+      "timestamp": "2026-12-24T01:39:43.998Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Raines Feldman Littrell LLP",
+      "title": "everest claimed Raines Feldman Littrell LLP (Professional Services)"
+    },
+    {
+      "id": "rmw-Sanguis-ISCC___JAROUDI_GROUP-2026-12-23T22_56_03_317518_00_00",
+      "timestamp": "2026-12-23T22:56:03.317Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "ISCC / JAROUDI GROUP",
+      "title": "Sanguis claimed ISCC / JAROUDI GROUP (Manufacturing)"
+    },
+    {
+      "id": "rmw-direwolf-Audio-Digest_Foundation-2026-12-23T21_36_03_411214_00_00",
+      "timestamp": "2026-12-23T21:36:03.411Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Audio-Digest Foundation",
+      "title": "direwolf claimed Audio-Digest Foundation (Education)"
+    },
     {
       "id": "rmw-play-Ivandafish-2026-12-23T20_31_33_697673_00_00",
       "timestamp": "2026-12-23T20:31:33.697Z",
@@ -371,204 +569,6 @@
       "dst_cc": "CA",
       "indicator": "Fowler Financial Group",
       "title": "N0n claimed Fowler Financial Group (Financial Services)"
-    },
-    {
-      "id": "rmw-N0n-Ardagh_Financial-2026-12-23T18_31_46_055881_00_00",
-      "timestamp": "2026-12-23T18:31:46.055Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CA",
-      "indicator": "Ardagh Financial",
-      "title": "N0n claimed Ardagh Financial (Financial Services)"
-    },
-    {
-      "id": "rmw-Global_Secret_Group-Allied_Moulded_Products-2026-12-23T18_24_29_527364_00_00",
-      "timestamp": "2026-12-23T18:24:29.527Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Allied Moulded Products",
-      "title": "Global Secret Group claimed Allied Moulded Products (Manufacturing)"
-    },
-    {
-      "id": "rmw-rhysida-Merit_Software-2026-12-23T17_45_58_293325_00_00",
-      "timestamp": "2026-12-23T17:45:58.293Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Merit Software",
-      "title": "rhysida claimed Merit Software (Technology)"
-    },
-    {
-      "id": "rmw-Paradox-Morgan_Lewis-2026-12-23T17_06_41_392338_00_00",
-      "timestamp": "2026-12-23T17:06:41.392Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Morgan Lewis",
-      "title": "Paradox claimed Morgan Lewis (Professional Services)"
-    },
-    {
-      "id": "rmw-BrainCipher-milberg_com-2026-12-23T16_51_43_333106_00_00",
-      "timestamp": "2026-12-23T16:51:43.333Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "milberg.com",
-      "title": "BrainCipher claimed milberg.com (Professional Services)"
-    },
-    {
-      "id": "rmw-Ivy_Glimmer-Intersnack_Group-2026-12-23T16_51_28_962965_00_00",
-      "timestamp": "2026-12-23T16:51:28.962Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Intersnack Group",
-      "title": "Ivy Glimmer claimed Intersnack Group (Agriculture and Food Production)"
-    },
-    {
-      "id": "rmw-everstake-nh_____c_com-2026-12-23T15_07_56_225735_00_00",
-      "timestamp": "2026-12-23T15:07:56.225Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "nh*****c.com",
-      "title": "everstake claimed nh*****c.com (Not Found)"
-    },
-    {
-      "id": "dshield-91.191.209.198-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "91.191.209.198",
-      "title": "Active scanner 91.191.209.198 (8153 reports)"
-    },
-    {
-      "id": "dshield-185.94.111.1-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "185.94.111.1",
-      "title": "Active scanner 185.94.111.1 (7310 reports)"
-    },
-    {
-      "id": "dshield-74.50.61.103-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "74.50.61.103",
-      "title": "Active scanner 74.50.61.103 (5888 reports)"
-    },
-    {
-      "id": "dshield-66.240.205.34-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "66.240.205.34",
-      "title": "Active scanner 66.240.205.34 (4671 reports)"
-    },
-    {
-      "id": "dshield-207.90.244.6-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "207.90.244.6",
-      "title": "Active scanner 207.90.244.6 (4525 reports)"
-    },
-    {
-      "id": "dshield-80.82.77.33-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "AU",
-      "indicator": "80.82.77.33",
-      "title": "Active scanner 80.82.77.33 (4497 reports)"
-    },
-    {
-      "id": "dshield-80.82.77.139-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "80.82.77.139",
-      "title": "Active scanner 80.82.77.139 (4488 reports)"
-    },
-    {
-      "id": "dshield-207.90.244.3-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "207.90.244.3",
-      "title": "Active scanner 207.90.244.3 (4466 reports)"
-    },
-    {
-      "id": "dshield-71.6.199.23-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "71.6.199.23",
-      "title": "Active scanner 71.6.199.23 (4282 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.27-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "GB",
-      "indicator": "167.94.145.27",
-      "title": "Active scanner 167.94.145.27 (4112 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.29-2026-12-23T14",
-      "timestamp": "2026-12-23T14:47:50.961Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "167.94.145.29",
-      "title": "Active scanner 167.94.145.29 (4105 reports)"
     }
   ]
 }
