@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-24T21:53:44.528Z",
+  "updatedAt": "2026-12-25T02:18:07.948Z",
   "counts": {
-    "h24": 57,
-    "d7": 468,
-    "d30": 484
+    "h24": 46,
+    "d7": 472,
+    "d30": 488
   },
   "byCategory24h": {
     "SCAN": 25,
-    "RMW": 32
+    "RMW": 21
   },
   "topSources24h": [
     [
-      "RU",
-      32
-    ],
-    [
       "CN",
       25
+    ],
+    [
+      "RU",
+      21
     ]
   ],
   "recent": [
@@ -296,6 +296,50 @@
       "title": "Active scanner 85.217.140.12 (399 reports)"
     },
     {
+      "id": "rmw-Whitearmor-Erotikk1_no-2026-12-24T21_04_01_485400_00_00",
+      "timestamp": "2026-12-24T21:04:01.485Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "NO",
+      "indicator": "Erotikk1.no",
+      "title": "Whitearmor claimed Erotikk1.no (Retail & E-Commerce)"
+    },
+    {
+      "id": "rmw-Vexy_Ransomware-Regard_Cam_ra-2026-12-24T18_32_02_767551_00_00",
+      "timestamp": "2026-12-24T18:32:02.767Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "FR",
+      "indicator": "Regard Caméra",
+      "title": "Vexy Ransomware claimed Regard Caméra (Other)"
+    },
+    {
+      "id": "rmw-Vexy_Ransomware-TUS_Network-2026-12-24T18_31_41_842920_00_00",
+      "timestamp": "2026-12-24T18:31:41.842Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "ID",
+      "indicator": "TUS Network",
+      "title": "Vexy Ransomware claimed TUS Network (Technology)"
+    },
+    {
+      "id": "rmw-interlock-DeQueen_Public_School-2026-12-24T18_10_58_272548_00_00",
+      "timestamp": "2026-12-24T18:10:58.272Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "DeQueen Public School",
+      "title": "interlock claimed DeQueen Public School (Education)"
+    },
+    {
       "id": "rmw-Falcon-Conduent_Incorporated-2026-12-24T17_22_03_341524_00_00",
       "timestamp": "2026-12-24T17:22:03.341Z",
       "category": "RMW",
@@ -525,50 +569,6 @@
       "dst_cc": "US",
       "indicator": "Bordas & Bordas",
       "title": "everest claimed Bordas & Bordas (Professional Services)"
-    },
-    {
-      "id": "rmw-everest-Reddy_Neumann_Brown_PC-2026-12-24T01_45_16_803561_00_00",
-      "timestamp": "2026-12-24T01:45:16.803Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Reddy Neumann Brown PC",
-      "title": "everest claimed Reddy Neumann Brown PC (Professional Services)"
-    },
-    {
-      "id": "rmw-everest-Pacific_Coast_Title_Company-2026-12-24T01_44_39_447539_00_00",
-      "timestamp": "2026-12-24T01:44:39.447Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Pacific Coast Title Company",
-      "title": "everest claimed Pacific Coast Title Company (Financial Services)"
-    },
-    {
-      "id": "rmw-everest-Southern_Oak_Insurance-2026-12-24T01_44_02_407920_00_00",
-      "timestamp": "2026-12-24T01:44:02.407Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Southern Oak Insurance",
-      "title": "everest claimed Southern Oak Insurance (Financial Services)"
-    },
-    {
-      "id": "rmw-everest-Column_Case_Management-2026-12-24T01_43_24_796033_00_00",
-      "timestamp": "2026-12-24T01:43:24.796Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Column Case Management",
-      "title": "everest claimed Column Case Management (Professional Services)"
     }
   ]
 }
