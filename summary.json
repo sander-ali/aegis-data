@@ -1,25 +1,36 @@
 {
-  "updatedAt": "2026-12-28T16:02:08.712Z",
+  "updatedAt": "2026-12-29T00:53:15.204Z",
   "counts": {
-    "h24": 116,
-    "d7": 695,
-    "d30": 923
+    "h24": 67,
+    "d7": 673,
+    "d30": 926
   },
   "byCategory24h": {
-    "SCAN": 100,
-    "RMW": 16
+    "RMW": 17,
+    "SCAN": 50
   },
   "topSources24h": [
     [
       "CN",
-      100
+      50
     ],
     [
       "RU",
-      16
+      17
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-qilin-The_Rosewood_Coroporation-2026-12-28T16_16_46_206243_00_00",
+      "timestamp": "2026-12-28T16:16:46.206Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "The Rosewood Coroporation",
+      "title": "qilin claimed The Rosewood Coroporation (Not Found)"
+    },
     {
       "id": "dshield-89.248.163.200-2026-12-28T16",
       "timestamp": "2026-12-28T16:02:08.712Z",
@@ -296,6 +307,28 @@
       "title": "Active scanner 167.94.146.76 (2164 reports)"
     },
     {
+      "id": "rmw-Wasp-Fronius-2026-12-28T15_59_41_536071_00_00",
+      "timestamp": "2026-12-28T15:59:41.536Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "AT",
+      "indicator": "Fronius",
+      "title": "Wasp claimed Fronius (Energy & Utilities)"
+    },
+    {
+      "id": "rmw-payload-REMASA-2026-12-28T12_59_27_284552_00_00",
+      "timestamp": "2026-12-28T12:59:27.284Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "ES",
+      "indicator": "REMASA",
+      "title": "payload claimed REMASA (Manufacturing)"
+    },
+    {
       "id": "rmw-payload-QS_Informatica-2026-12-28T11_49_24_093432_00_00",
       "timestamp": "2026-12-28T11:49:24.093Z",
       "category": "RMW",
@@ -536,39 +569,6 @@
       "dst_cc": "AU",
       "indicator": "85.217.140.3",
       "title": "Active scanner 85.217.140.3 (381 reports)"
-    },
-    {
-      "id": "dshield-185.224.128.16-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "185.224.128.16",
-      "title": "Active scanner 185.224.128.16 (378 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.6-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "85.217.140.6",
-      "title": "Active scanner 85.217.140.6 (377 reports)"
-    },
-    {
-      "id": "dshield-85.217.149.13-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "85.217.149.13",
-      "title": "Active scanner 85.217.149.13 (366 reports)"
     }
   ]
 }
