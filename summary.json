@@ -1,25 +1,311 @@
 {
-  "updatedAt": "2026-12-29T16:26:51.613Z",
+  "updatedAt": "2026-12-29T22:38:17.197Z",
   "counts": {
-    "h24": 59,
-    "d7": 694,
-    "d30": 985
+    "h24": 84,
+    "d7": 692,
+    "d30": 1018
   },
   "byCategory24h": {
-    "SCAN": 25,
+    "SCAN": 50,
     "RMW": 34
   },
   "topSources24h": [
     [
-      "RU",
-      34
+      "CN",
+      50
     ],
     [
-      "CN",
-      25
+      "RU",
+      34
     ]
   ],
   "recent": [
+    {
+      "id": "dshield-91.191.209.198-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "91.191.209.198",
+      "title": "Active scanner 91.191.209.198 (8153 reports)"
+    },
+    {
+      "id": "dshield-185.94.111.1-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "185.94.111.1",
+      "title": "Active scanner 185.94.111.1 (7310 reports)"
+    },
+    {
+      "id": "dshield-74.50.61.103-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "74.50.61.103",
+      "title": "Active scanner 74.50.61.103 (5888 reports)"
+    },
+    {
+      "id": "dshield-66.240.205.34-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "66.240.205.34",
+      "title": "Active scanner 66.240.205.34 (4671 reports)"
+    },
+    {
+      "id": "dshield-207.90.244.6-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "207.90.244.6",
+      "title": "Active scanner 207.90.244.6 (4525 reports)"
+    },
+    {
+      "id": "dshield-80.82.77.33-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "80.82.77.33",
+      "title": "Active scanner 80.82.77.33 (4497 reports)"
+    },
+    {
+      "id": "dshield-80.82.77.139-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "80.82.77.139",
+      "title": "Active scanner 80.82.77.139 (4488 reports)"
+    },
+    {
+      "id": "dshield-207.90.244.3-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "207.90.244.3",
+      "title": "Active scanner 207.90.244.3 (4466 reports)"
+    },
+    {
+      "id": "dshield-71.6.199.23-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "71.6.199.23",
+      "title": "Active scanner 71.6.199.23 (4282 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.27-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "167.94.145.27",
+      "title": "Active scanner 167.94.145.27 (4112 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.29-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "167.94.145.29",
+      "title": "Active scanner 167.94.145.29 (4105 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.25-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "167.94.145.25",
+      "title": "Active scanner 167.94.145.25 (4103 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.16-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "167.94.145.16",
+      "title": "Active scanner 167.94.145.16 (4078 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.28-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "167.94.145.28",
+      "title": "Active scanner 167.94.145.28 (4074 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.24-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "167.94.145.24",
+      "title": "Active scanner 167.94.145.24 (4062 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.30-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "167.94.145.30",
+      "title": "Active scanner 167.94.145.30 (4055 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.31-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "167.94.145.31",
+      "title": "Active scanner 167.94.145.31 (4046 reports)"
+    },
+    {
+      "id": "dshield-93.174.95.106-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "93.174.95.106",
+      "title": "Active scanner 93.174.95.106 (4044 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.20-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "167.94.145.20",
+      "title": "Active scanner 167.94.145.20 (4038 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.22-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "167.94.145.22",
+      "title": "Active scanner 167.94.145.22 (4034 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.23-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "167.94.145.23",
+      "title": "Active scanner 167.94.145.23 (4031 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.21-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "167.94.145.21",
+      "title": "Active scanner 167.94.145.21 (3996 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.26-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "167.94.145.26",
+      "title": "Active scanner 167.94.145.26 (3986 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.17-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "167.94.145.17",
+      "title": "Active scanner 167.94.145.17 (3984 reports)"
+    },
+    {
+      "id": "dshield-167.94.145.18-2026-12-29T22",
+      "timestamp": "2026-12-29T22:38:17.197Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "167.94.145.18",
+      "title": "Active scanner 167.94.145.18 (3968 reports)"
+    },
+    {
+      "id": "rmw-rhysida-Quinault_Indian_Nation-2026-12-29T17_27_49_818432_00_00",
+      "timestamp": "2026-12-29T17:27:49.818Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Quinault Indian Nation",
+      "title": "rhysida claimed Quinault Indian Nation (Government & Defense)"
+    },
     {
       "id": "dshield-139.144.135.236-2026-12-29T16",
       "timestamp": "2026-12-29T16:26:51.613Z",
@@ -283,292 +569,6 @@
       "dst_cc": "SG",
       "indicator": "97.107.134.31",
       "title": "Active scanner 97.107.134.31 (296 reports)"
-    },
-    {
-      "id": "dshield-139.177.206.6-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "139.177.206.6",
-      "title": "Active scanner 139.177.206.6 (295 reports)"
-    },
-    {
-      "id": "rmw-Sanguis-SIRA_KVINA-2026-12-29T11_56_47_521879_00_00",
-      "timestamp": "2026-12-29T11:56:47.521Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "NO",
-      "indicator": "SIRA KVINA",
-      "title": "Sanguis claimed SIRA KVINA (Energy & Utilities)"
-    },
-    {
-      "id": "rmw-rhysida-Marcali-2026-12-29T11_35_20_535661_00_00",
-      "timestamp": "2026-12-29T11:35:20.535Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CO",
-      "indicator": "Marcali",
-      "title": "rhysida claimed Marcali (Retail & E-Commerce)"
-    },
-    {
-      "id": "rmw-qilin-Pan_Brothers_Associates_Inc_-2026-12-29T11_34_25_724484_00_00",
-      "timestamp": "2026-12-29T11:34:25.724Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Pan Brothers Associates Inc.",
-      "title": "qilin claimed Pan Brothers Associates Inc. (Professional Services)"
-    },
-    {
-      "id": "rmw-qilin-Crue_Universidades_Espa_olas-2026-12-29T11_33_05_424939_00_00",
-      "timestamp": "2026-12-29T11:33:05.424Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "ES",
-      "indicator": "Crue Universidades Españolas",
-      "title": "qilin claimed Crue Universidades Españolas (Education)"
-    },
-    {
-      "id": "rmw-qilin-Resource_One-2026-12-29T11_31_42_735282_00_00",
-      "timestamp": "2026-12-29T11:31:42.735Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Resource One",
-      "title": "qilin claimed Resource One (Not Found)"
-    },
-    {
-      "id": "rmw-Syntax-QuickFee-2026-12-29T10_59_18_501179_00_00",
-      "timestamp": "2026-12-29T10:59:18.501Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "AU",
-      "indicator": "QuickFee",
-      "title": "Syntax claimed QuickFee (Financial Services)"
-    },
-    {
-      "id": "rmw-N0n-Company__437-2026-12-29T10_55_03_764073_00_00",
-      "timestamp": "2026-12-29T10:55:03.764Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #437",
-      "title": "N0n claimed Company #437 (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Company__436-2026-12-29T08_24_24_151842_00_00",
-      "timestamp": "2026-12-29T08:24:24.151Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "IN",
-      "indicator": "Company #436",
-      "title": "N0n claimed Company #436 (Healthcare)"
-    },
-    {
-      "id": "rmw-Falcon-Chewy__Inc-2026-12-29T08_22_33_549471_00_00",
-      "timestamp": "2026-12-29T08:22:33.549Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Chewy, Inc",
-      "title": "Falcon claimed Chewy, Inc (Retail & E-Commerce)"
-    },
-    {
-      "id": "rmw-emperador-V_K_D__Transport_Limited-2026-12-29T08_21_37_307772_00_00",
-      "timestamp": "2026-12-29T08:21:37.307Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "TT",
-      "indicator": "V.K.D. Transport Limited",
-      "title": "emperador claimed V.K.D. Transport Limited (Transportation)"
-    },
-    {
-      "id": "rmw-N0n-Company__435-2026-12-29T07_26_20_491500_00_00",
-      "timestamp": "2026-12-29T07:26:20.491Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "FR",
-      "indicator": "Company #435",
-      "title": "N0n claimed Company #435 (Technology)"
-    },
-    {
-      "id": "rmw-N0n-Company__434-2026-12-29T07_25_47_835725_00_00",
-      "timestamp": "2026-12-29T07:25:47.835Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CZ",
-      "indicator": "Company #434",
-      "title": "N0n claimed Company #434 (Hospitality)"
-    },
-    {
-      "id": "rmw-N0n-Company__433-2026-12-29T07_25_15_183041_00_00",
-      "timestamp": "2026-12-29T07:25:15.183Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "GR",
-      "indicator": "Company #433",
-      "title": "N0n claimed Company #433 (Healthcare)"
-    },
-    {
-      "id": "rmw-Wasp-CCDRC-2026-12-29T06_05_06_957714_00_00",
-      "timestamp": "2026-12-29T06:05:06.957Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "PT",
-      "indicator": "CCDRC",
-      "title": "Wasp claimed CCDRC (Government & Defense)"
-    },
-    {
-      "id": "rmw-Wasp-TriHealth-2026-12-29T06_04_36_063705_00_00",
-      "timestamp": "2026-12-29T06:04:36.063Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "TriHealth",
-      "title": "Wasp claimed TriHealth (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Company__432-2026-12-29T05_54_57_203299_00_00",
-      "timestamp": "2026-12-29T05:54:57.203Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #432",
-      "title": "N0n claimed Company #432 (Professional Services)"
-    },
-    {
-      "id": "rmw-N0n-Company__431-2026-12-29T04_58_33_777773_00_00",
-      "timestamp": "2026-12-29T04:58:33.777Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #431",
-      "title": "N0n claimed Company #431 (Professional Services)"
-    },
-    {
-      "id": "rmw-N0n-Company__430-2026-12-29T04_57_55_001586_00_00",
-      "timestamp": "2026-12-29T04:57:55.001Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CA",
-      "indicator": "Company #430",
-      "title": "N0n claimed Company #430 (Technology)"
-    },
-    {
-      "id": "rmw-N0n-Company__429-2026-12-29T04_57_21_284787_00_00",
-      "timestamp": "2026-12-29T04:57:21.284Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #429",
-      "title": "N0n claimed Company #429 (Financial Services)"
-    },
-    {
-      "id": "rmw-N0n-Company__428-2026-12-29T04_56_47_654932_00_00",
-      "timestamp": "2026-12-29T04:56:47.654Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CL",
-      "indicator": "Company #428",
-      "title": "N0n claimed Company #428 (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Company__427-2026-12-29T04_56_13_879637_00_00",
-      "timestamp": "2026-12-29T04:56:13.879Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #427",
-      "title": "N0n claimed Company #427 (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Company__426-2026-12-29T04_55_36_252556_00_00",
-      "timestamp": "2026-12-29T04:55:36.252Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "ZA",
-      "indicator": "Company #426",
-      "title": "N0n claimed Company #426 (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Company__425-2026-12-29T04_54_57_997482_00_00",
-      "timestamp": "2026-12-29T04:54:57.997Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Company #425",
-      "title": "N0n claimed Company #425 (Professional Services)"
-    },
-    {
-      "id": "rmw-Wasp-Standard_Insurance-2026-12-29T01_02_34_582101_00_00",
-      "timestamp": "2026-12-29T01:02:34.582Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Standard Insurance",
-      "title": "Wasp claimed Standard Insurance (Financial Services)"
-    },
-    {
-      "id": "rmw-Paradox-KKR-2026-12-29T00_25_33_003582_00_00",
-      "timestamp": "2026-12-29T00:25:33.003Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "KKR",
-      "title": "Paradox claimed KKR (Financial Services)"
     }
   ]
 }
