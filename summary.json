@@ -1,25 +1,146 @@
 {
-  "updatedAt": "2026-12-29T00:53:15.204Z",
+  "updatedAt": "2026-12-29T07:59:14.701Z",
   "counts": {
-    "h24": 67,
-    "d7": 673,
-    "d30": 926
+    "h24": 45,
+    "d7": 677,
+    "d30": 922
   },
   "byCategory24h": {
-    "RMW": 17,
-    "SCAN": 50
+    "RMW": 20,
+    "SCAN": 25
   },
   "topSources24h": [
     [
       "CN",
-      50
+      25
     ],
     [
       "RU",
-      17
+      20
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-Wasp-Standard_Insurance-2026-12-29T01_02_34_582101_00_00",
+      "timestamp": "2026-12-29T01:02:34.582Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Standard Insurance",
+      "title": "Wasp claimed Standard Insurance (Financial Services)"
+    },
+    {
+      "id": "rmw-Paradox-KKR-2026-12-29T00_25_33_003582_00_00",
+      "timestamp": "2026-12-29T00:25:33.003Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "KKR",
+      "title": "Paradox claimed KKR (Financial Services)"
+    },
+    {
+      "id": "rmw-Wasp-iTalk_Global_Communications__iTalkBB_-2026-12-28T23_00_34_695349_00_00",
+      "timestamp": "2026-12-28T23:00:34.695Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "iTalk Global Communications (iTalkBB)",
+      "title": "Wasp claimed iTalk Global Communications (iTalkBB) (Technology)"
+    },
+    {
+      "id": "rmw-play-Viewit-2026-12-28T22_11_19_648490_00_00",
+      "timestamp": "2026-12-28T22:11:19.648Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CA",
+      "indicator": "Viewit",
+      "title": "play claimed Viewit (Not Found)"
+    },
+    {
+      "id": "rmw-play-Televere_Systems-2026-12-28T22_10_45_820025_00_00",
+      "timestamp": "2026-12-28T22:10:45.820Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Televere Systems",
+      "title": "play claimed Televere Systems (Not Found)"
+    },
+    {
+      "id": "rmw-play-Law_Offices_EJS-2026-12-28T22_10_12_467408_00_00",
+      "timestamp": "2026-12-28T22:10:12.467Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Law Offices EJS",
+      "title": "play claimed Law Offices EJS (Professional Services)"
+    },
+    {
+      "id": "rmw-play-Backer_Landscaping-2026-12-28T22_09_38_082217_00_00",
+      "timestamp": "2026-12-28T22:09:38.082Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Backer Landscaping",
+      "title": "play claimed Backer Landscaping (Other)"
+    },
+    {
+      "id": "rmw-play-Advision_Development-2026-12-28T22_09_04_380526_00_00",
+      "timestamp": "2026-12-28T22:09:04.380Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CR",
+      "indicator": "Advision Development",
+      "title": "play claimed Advision Development (Not Found)"
+    },
+    {
+      "id": "rmw-Wasp-Krka_Pharma_India-2026-12-28T21_49_48_095661_00_00",
+      "timestamp": "2026-12-28T21:49:48.095Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IN",
+      "indicator": "Krka Pharma India",
+      "title": "Wasp claimed Krka Pharma India (Healthcare)"
+    },
+    {
+      "id": "rmw-Ivy_Glimmer-Publications-2026-12-28T21_24_34_537021_00_00",
+      "timestamp": "2026-12-28T21:24:34.537Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Publications",
+      "title": "Ivy Glimmer claimed Publications (Professional Services)"
+    },
+    {
+      "id": "rmw-BrainCipher-stoneridgeinsurance_ca-2026-12-28T21_21_12_522274_00_00",
+      "timestamp": "2026-12-28T21:21:12.522Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CA",
+      "indicator": "stoneridgeinsurance.ca",
+      "title": "BrainCipher claimed stoneridgeinsurance.ca (Financial Services)"
+    },
     {
       "id": "rmw-qilin-The_Rosewood_Coroporation-2026-12-28T16_16_46_206243_00_00",
       "timestamp": "2026-12-28T16:16:46.206Z",
@@ -448,127 +569,6 @@
       "dst_cc": "JP",
       "indicator": "86.54.31.34",
       "title": "Active scanner 86.54.31.34 (507 reports)"
-    },
-    {
-      "id": "dshield-86.54.31.36-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "AU",
-      "indicator": "86.54.31.36",
-      "title": "Active scanner 86.54.31.36 (481 reports)"
-    },
-    {
-      "id": "dshield-178.20.210.151-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "178.20.210.151",
-      "title": "Active scanner 178.20.210.151 (480 reports)"
-    },
-    {
-      "id": "dshield-86.54.31.44-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "86.54.31.44",
-      "title": "Active scanner 86.54.31.44 (464 reports)"
-    },
-    {
-      "id": "dshield-79.124.62.230-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "79.124.62.230",
-      "title": "Active scanner 79.124.62.230 (453 reports)"
-    },
-    {
-      "id": "dshield-79.124.62.126-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "GB",
-      "indicator": "79.124.62.126",
-      "title": "Active scanner 79.124.62.126 (440 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.12-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "85.217.140.12",
-      "title": "Active scanner 85.217.140.12 (399 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.1-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "85.217.140.1",
-      "title": "Active scanner 85.217.140.1 (397 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.9-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "85.217.140.9",
-      "title": "Active scanner 85.217.140.9 (396 reports)"
-    },
-    {
-      "id": "dshield-85.217.149.24-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "85.217.149.24",
-      "title": "Active scanner 85.217.149.24 (386 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.15-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "85.217.140.15",
-      "title": "Active scanner 85.217.140.15 (385 reports)"
-    },
-    {
-      "id": "dshield-85.217.140.3-2026-12-28T05",
-      "timestamp": "2026-12-28T05:43:09.140Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "AU",
-      "indicator": "85.217.140.3",
-      "title": "Active scanner 85.217.140.3 (381 reports)"
     }
   ]
 }
