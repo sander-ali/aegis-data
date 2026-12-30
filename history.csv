@@ -1,4 +1,13 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+rmw-N0n-Blue_Cross_and_Blue_Shield_of_Illinois-2026-12-30T03_25_55_301849_00_00,2026-12-30T03:25:55.301Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blue Cross and Blue Shield of Illinois,N0n claimed Blue Cross and Blue Shield of Illinois (Healthcare)
+rmw-Sub-Rosa-S____L__-2026-12-30T02_45_58_942328_00_00,2026-12-30T02:45:58.942Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,S___ L__,Sub-Rosa claimed S___ L__ (Not Found)
+rmw-N0n-Blue_Cross_Blue_Shield_of_Arizona-2026-12-30T00_25_51_131584_00_00,2026-12-30T00:25:51.131Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blue Cross Blue Shield of Arizona,N0n claimed Blue Cross Blue Shield of Arizona (Healthcare)
+rmw-N0n-Blue_Cross_and_Blue_Shield_of_Texas-2026-12-30T00_25_11_722135_00_00,2026-12-30T00:25:11.722Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blue Cross and Blue Shield of Texas,N0n claimed Blue Cross and Blue Shield of Texas (Healthcare)
+rmw-N0n-Blue_Cross_Blue_Shield_of_Oklahoma-2026-12-30T00_24_36_025944_00_00,2026-12-30T00:24:36.025Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blue Cross Blue Shield of Oklahoma,N0n claimed Blue Cross Blue Shield of Oklahoma (Healthcare)
+rmw-N0n-Blue_Cross_and_Blue_Shield_of_Montana-2026-12-30T00_24_00_073717_00_00,2026-12-30T00:24:00.073Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Blue Cross and Blue Shield of Montana,N0n claimed Blue Cross and Blue Shield of Montana (Healthcare)
+rmw-lockbit5-studiodechiara_eu-2026-12-29T23_52_02_802289_00_00,2026-12-29T23:52:02.802Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,IT,studiodechiara.eu,lockbit5 claimed studiodechiara.eu (Professional Services)
+rmw-2027_Dataleaks-mccabes_com-2026-12-29T23_20_58_863110_00_00,2026-12-29T23:20:58.863Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,mccabes.com,2027 Dataleaks claimed mccabes.com (Retail & E-Commerce)
+rmw-2027_Dataleaks-gpdgroup_com-2026-12-29T23_20_22_780303_00_00,2026-12-29T23:20:22.780Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,gpdgroup.com,2027 Dataleaks claimed gpdgroup.com (Professional Services)
 dshield-91.191.209.198-2026-12-29T22,2026-12-29T22:38:17.197Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,91.191.209.198,Active scanner 91.191.209.198 (8153 reports)
 dshield-185.94.111.1-2026-12-29T22,2026-12-29T22:38:17.197Z,SCAN,SANS-DSHIELD,MEDIUM,CN,DE,185.94.111.1,Active scanner 185.94.111.1 (7310 reports)
 dshield-74.50.61.103-2026-12-29T22,2026-12-29T22:38:17.197Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,74.50.61.103,Active scanner 74.50.61.103 (5888 reports)

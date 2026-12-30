@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T03:22:03.330Z",
+  "updatedAt": "2026-12-30T11:41:04.487Z",
   "counts": {
-    "h24": 86,
-    "d7": 697,
-    "d30": 1023
+    "h24": 73,
+    "d7": 673,
+    "d30": 1032
   },
   "byCategory24h": {
-    "SCAN": 50,
-    "RMW": 36
+    "RMW": 23,
+    "SCAN": 50
   },
   "topSources24h": [
     [
@@ -16,10 +16,109 @@
     ],
     [
       "RU",
-      36
+      23
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Illinois-2026-12-30T03_25_55_301849_00_00",
+      "timestamp": "2026-12-30T03:25:55.301Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blue Cross and Blue Shield of Illinois",
+      "title": "N0n claimed Blue Cross and Blue Shield of Illinois (Healthcare)"
+    },
+    {
+      "id": "rmw-Sub-Rosa-S____L__-2026-12-30T02_45_58_942328_00_00",
+      "timestamp": "2026-12-30T02:45:58.942Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "S___ L__",
+      "title": "Sub-Rosa claimed S___ L__ (Not Found)"
+    },
+    {
+      "id": "rmw-N0n-Blue_Cross_Blue_Shield_of_Arizona-2026-12-30T00_25_51_131584_00_00",
+      "timestamp": "2026-12-30T00:25:51.131Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blue Cross Blue Shield of Arizona",
+      "title": "N0n claimed Blue Cross Blue Shield of Arizona (Healthcare)"
+    },
+    {
+      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Texas-2026-12-30T00_25_11_722135_00_00",
+      "timestamp": "2026-12-30T00:25:11.722Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blue Cross and Blue Shield of Texas",
+      "title": "N0n claimed Blue Cross and Blue Shield of Texas (Healthcare)"
+    },
+    {
+      "id": "rmw-N0n-Blue_Cross_Blue_Shield_of_Oklahoma-2026-12-30T00_24_36_025944_00_00",
+      "timestamp": "2026-12-30T00:24:36.025Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blue Cross Blue Shield of Oklahoma",
+      "title": "N0n claimed Blue Cross Blue Shield of Oklahoma (Healthcare)"
+    },
+    {
+      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Montana-2026-12-30T00_24_00_073717_00_00",
+      "timestamp": "2026-12-30T00:24:00.073Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Blue Cross and Blue Shield of Montana",
+      "title": "N0n claimed Blue Cross and Blue Shield of Montana (Healthcare)"
+    },
+    {
+      "id": "rmw-lockbit5-studiodechiara_eu-2026-12-29T23_52_02_802289_00_00",
+      "timestamp": "2026-12-29T23:52:02.802Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "IT",
+      "indicator": "studiodechiara.eu",
+      "title": "lockbit5 claimed studiodechiara.eu (Professional Services)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-mccabes_com-2026-12-29T23_20_58_863110_00_00",
+      "timestamp": "2026-12-29T23:20:58.863Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "mccabes.com",
+      "title": "2027 Dataleaks claimed mccabes.com (Retail & E-Commerce)"
+    },
+    {
+      "id": "rmw-2027_Dataleaks-gpdgroup_com-2026-12-29T23_20_22_780303_00_00",
+      "timestamp": "2026-12-29T23:20:22.780Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "gpdgroup.com",
+      "title": "2027 Dataleaks claimed gpdgroup.com (Professional Services)"
+    },
     {
       "id": "dshield-91.191.209.198-2026-12-29T22",
       "timestamp": "2026-12-29T22:38:17.197Z",
@@ -470,105 +569,6 @@
       "dst_cc": "GB",
       "indicator": "143.42.227.223",
       "title": "Active scanner 143.42.227.223 (309 reports)"
-    },
-    {
-      "id": "dshield-50.116.30.65-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "50.116.30.65",
-      "title": "Active scanner 50.116.30.65 (308 reports)"
-    },
-    {
-      "id": "dshield-45.56.72.13-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "45.56.72.13",
-      "title": "Active scanner 45.56.72.13 (305 reports)"
-    },
-    {
-      "id": "dshield-45.33.96.174-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "45.33.96.174",
-      "title": "Active scanner 45.33.96.174 (304 reports)"
-    },
-    {
-      "id": "dshield-45.56.100.206-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "45.56.100.206",
-      "title": "Active scanner 45.56.100.206 (303 reports)"
-    },
-    {
-      "id": "dshield-45.33.7.4-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "45.33.7.4",
-      "title": "Active scanner 45.33.7.4 (303 reports)"
-    },
-    {
-      "id": "dshield-45.33.75.28-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "AU",
-      "indicator": "45.33.75.28",
-      "title": "Active scanner 45.33.75.28 (302 reports)"
-    },
-    {
-      "id": "dshield-96.126.98.20-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "96.126.98.20",
-      "title": "Active scanner 96.126.98.20 (299 reports)"
-    },
-    {
-      "id": "dshield-96.126.106.177-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "96.126.106.177",
-      "title": "Active scanner 96.126.106.177 (299 reports)"
-    },
-    {
-      "id": "dshield-45.33.96.41-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "45.33.96.41",
-      "title": "Active scanner 45.33.96.41 (298 reports)"
     }
   ]
 }
