@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T22:38:17.197Z",
+  "updatedAt": "2026-12-30T03:22:03.330Z",
   "counts": {
-    "h24": 84,
-    "d7": 692,
-    "d30": 1018
+    "h24": 86,
+    "d7": 697,
+    "d30": 1023
   },
   "byCategory24h": {
     "SCAN": 50,
-    "RMW": 34
+    "RMW": 36
   },
   "topSources24h": [
     [
@@ -16,7 +16,7 @@
     ],
     [
       "RU",
-      34
+      36
     ]
   ],
   "recent": [
@@ -296,6 +296,61 @@
       "title": "Active scanner 167.94.145.18 (3968 reports)"
     },
     {
+      "id": "rmw-m3rx-blendresorts_com-2026-12-29T22_05_54_985540_00_00",
+      "timestamp": "2026-12-29T22:05:54.985Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "EG",
+      "indicator": "blendresorts.com",
+      "title": "m3rx claimed blendresorts.com (Hospitality)"
+    },
+    {
+      "id": "rmw-Dark_Project-Dorsey_Trailer-2026-12-29T21_21_37_680531_00_00",
+      "timestamp": "2026-12-29T21:21:37.680Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Dorsey Trailer",
+      "title": "Dark Project claimed Dorsey Trailer (Manufacturing)"
+    },
+    {
+      "id": "rmw-Dark_Project-Howard_McCray-2026-12-29T20_22_31_162995_00_00",
+      "timestamp": "2026-12-29T20:22:31.162Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Howard McCray",
+      "title": "Dark Project claimed Howard McCray (Manufacturing)"
+    },
+    {
+      "id": "rmw-rhysida-Greater_Miami_Convention___Visitors_Bureau-2026-12-29T19_56_31_00250",
+      "timestamp": "2026-12-29T19:56:31.002Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Greater Miami Convention & Visitors Bureau",
+      "title": "rhysida claimed Greater Miami Convention & Visitors Bureau (Hospitality)"
+    },
+    {
+      "id": "rmw-OBSOFT-Company__11-2026-12-29T19_23_49_616661_00_00",
+      "timestamp": "2026-12-29T19:23:49.616Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Company #11",
+      "title": "OBSOFT claimed Company #11 (Healthcare)"
+    },
+    {
       "id": "rmw-rhysida-Quinault_Indian_Nation-2026-12-29T17_27_49_818432_00_00",
       "timestamp": "2026-12-29T17:27:49.818Z",
       "category": "RMW",
@@ -514,61 +569,6 @@
       "dst_cc": "US",
       "indicator": "45.33.96.41",
       "title": "Active scanner 45.33.96.41 (298 reports)"
-    },
-    {
-      "id": "dshield-173.255.248.25-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "GB",
-      "indicator": "173.255.248.25",
-      "title": "Active scanner 173.255.248.25 (297 reports)"
-    },
-    {
-      "id": "dshield-45.56.82.11-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "45.56.82.11",
-      "title": "Active scanner 45.56.82.11 (297 reports)"
-    },
-    {
-      "id": "dshield-45.33.16.187-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "45.33.16.187",
-      "title": "Active scanner 45.33.16.187 (297 reports)"
-    },
-    {
-      "id": "dshield-50.116.44.20-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "50.116.44.20",
-      "title": "Active scanner 50.116.44.20 (297 reports)"
-    },
-    {
-      "id": "dshield-97.107.134.31-2026-12-29T16",
-      "timestamp": "2026-12-29T16:26:51.613Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "97.107.134.31",
-      "title": "Active scanner 97.107.134.31 (296 reports)"
     }
   ]
 }
