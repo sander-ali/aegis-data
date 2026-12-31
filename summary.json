@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T16:11:09.522Z",
+  "updatedAt": "2026-12-31T22:33:29.705Z",
   "counts": {
-    "h24": 46,
-    "d7": 627,
-    "d30": 1081
+    "h24": 42,
+    "d7": 596,
+    "d30": 1084
   },
   "byCategory24h": {
-    "SCAN": 33,
-    "RMW": 13
+    "RMW": 9,
+    "SCAN": 33
   },
   "topSources24h": [
     [
@@ -16,10 +16,21 @@
     ],
     [
       "RU",
-      13
+      9
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-Kodot-medsimple_com-2026-12-31T16_53_41_490085_00_00",
+      "timestamp": "2026-12-31T16:53:41.490Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "BR",
+      "indicator": "medsimple.com",
+      "title": "Kodot claimed medsimple.com (Education)"
+    },
     {
       "id": "dshield-134.209.43.25-2026-12-31T16",
       "timestamp": "2026-12-31T16:11:09.522Z",
@@ -63,6 +74,28 @@
       "dst_cc": "SG",
       "indicator": "54.149.154.160",
       "title": "Active scanner 54.149.154.160 (1 reports)"
+    },
+    {
+      "id": "rmw-Spirals-WorkWell-2026-12-31T13_03_16_513362_00_00",
+      "timestamp": "2026-12-31T13:03:16.513Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "WorkWell",
+      "title": "Spirals claimed WorkWell (Healthcare)"
+    },
+    {
+      "id": "rmw-m3rx-profileproducts_com_au-2026-12-31T12_39_01_645962_00_00",
+      "timestamp": "2026-12-31T12:39:01.645Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "AU",
+      "indicator": "profileproducts.com.au",
+      "title": "m3rx claimed profileproducts.com.au (Retail & E-Commerce)"
     },
     {
       "id": "rmw-BrainCipher-tdk_com-2026-12-31T08_21_19_602610_00_00",
@@ -536,39 +569,6 @@
       "dst_cc": "US",
       "indicator": "Waller County Sheriff Office",
       "title": "rhysida claimed Waller County Sheriff Office (Government & Defense)"
-    },
-    {
-      "id": "rmw-Nothing-MIBA_College-2026-12-30T09_38_03_557411_00_00",
-      "timestamp": "2026-12-30T09:38:03.557Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "MM",
-      "indicator": "MIBA College",
-      "title": "Nothing claimed MIBA College (Education)"
-    },
-    {
-      "id": "rmw-Exodus-Softok2-2026-12-30T07_53_04_355735_00_00",
-      "timestamp": "2026-12-30T07:53:04.355Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "MX",
-      "indicator": "Softok2",
-      "title": "Exodus claimed Softok2 (Technology)"
-    },
-    {
-      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Illinois-2026-12-30T03_25_55_301849_00_00",
-      "timestamp": "2026-12-30T03:25:55.301Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Blue Cross and Blue Shield of Illinois",
-      "title": "N0n claimed Blue Cross and Blue Shield of Illinois (Healthcare)"
     }
   ]
 }
