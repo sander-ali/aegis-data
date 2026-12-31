@@ -1,4 +1,6 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+rmw-everest-health_and_life_AG-2026-12-31T03_10_59_829424_00_00,2026-12-31T03:10:59.829Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,CH,health and life AG,everest claimed health and life AG (Healthcare)
+rmw-Wasp-Palm_Beach_County-2026-12-31T03_02_18_996866_00_00,2026-12-31T03:02:18.996Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Palm Beach County,Wasp claimed Palm Beach County (Government & Defense)
 dshield-134.209.43.25-2026-12-31T00,2026-12-31T00:56:59.916Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,134.209.43.25,Active scanner 134.209.43.25 (1 reports)
 dshield-208.53.50.22-2026-12-31T00,2026-12-31T00:56:59.916Z,SCAN,SANS-DSHIELD,MEDIUM,CN,DE,208.53.50.22,Active scanner 208.53.50.22 (1 reports)
 dshield-34.130.208.131-2026-12-31T00,2026-12-31T00:56:59.916Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,34.130.208.131,Active scanner 34.130.208.131 (1 reports)
@@ -28,6 +30,9 @@ dshield-167.94.145.21-2026-12-30T23,2026-12-30T23:14:33.350Z,SCAN,SANS-DSHIELD,M
 dshield-167.94.145.26-2026-12-30T23,2026-12-30T23:14:33.350Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,167.94.145.26,Active scanner 167.94.145.26 (3986 reports)
 dshield-167.94.145.17-2026-12-30T23,2026-12-30T23:14:33.350Z,SCAN,SANS-DSHIELD,MEDIUM,CN,SG,167.94.145.17,Active scanner 167.94.145.17 (3984 reports)
 dshield-167.94.145.18-2026-12-30T23,2026-12-30T23:14:33.350Z,SCAN,SANS-DSHIELD,MEDIUM,CN,JP,167.94.145.18,Active scanner 167.94.145.18 (3968 reports)
+rmw-payload-Dieckhoff_Textilsysteme-2026-12-30T22_52_19_866179_00_00,2026-12-30T22:52:19.866Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,DE,Dieckhoff Textilsysteme,payload claimed Dieckhoff Textilsysteme (Manufacturing)
+rmw-payload-S__e_Schachtel_Manufaktur-2026-12-30T22_50_38_566530_00_00,2026-12-30T22:50:38.566Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,DE,Süße Schachtel Manufaktur,payload claimed Süße Schachtel Manufaktur (Manufacturing)
+rmw-CuckLeaks-Openly-2026-12-30T22_31_21_027244_00_00,2026-12-30T22:31:21.027Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Openly,CuckLeaks claimed Openly (Financial Services)
 rmw-BrainCipher-arnamarketing_com-2026-12-30T20_51_20_641543_00_00,2026-12-30T20:51:20.641Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,BR,arnamarketing.com,BrainCipher claimed arnamarketing.com (Professional Services)
 rmw-rhysida-US_Conec-2026-12-30T20_39_46_160241_00_00,2026-12-30T20:39:46.160Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,US Conec,rhysida claimed US Conec (Manufacturing)
 rmw-qilin-Berger_Logistik-2026-12-30T18_23_43_948822_00_00,2026-12-30T18:23:43.948Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,DE,Berger Logistik,qilin claimed Berger Logistik (Transportation)

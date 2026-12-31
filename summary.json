@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T00:56:59.916Z",
+  "updatedAt": "2026-12-31T07:52:01.851Z",
   "counts": {
-    "h24": 40,
-    "d7": 642,
-    "d30": 1070
+    "h24": 43,
+    "d7": 631,
+    "d30": 1075
   },
   "byCategory24h": {
-    "SCAN": 29,
-    "RMW": 11
+    "RMW": 14,
+    "SCAN": 29
   },
   "topSources24h": [
     [
@@ -16,10 +16,32 @@
     ],
     [
       "RU",
-      11
+      14
     ]
   ],
   "recent": [
+    {
+      "id": "rmw-everest-health_and_life_AG-2026-12-31T03_10_59_829424_00_00",
+      "timestamp": "2026-12-31T03:10:59.829Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "CH",
+      "indicator": "health and life AG",
+      "title": "everest claimed health and life AG (Healthcare)"
+    },
+    {
+      "id": "rmw-Wasp-Palm_Beach_County-2026-12-31T03_02_18_996866_00_00",
+      "timestamp": "2026-12-31T03:02:18.996Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Palm Beach County",
+      "title": "Wasp claimed Palm Beach County (Government & Defense)"
+    },
     {
       "id": "dshield-134.209.43.25-2026-12-31T00",
       "timestamp": "2026-12-31T00:56:59.916Z",
@@ -340,6 +362,39 @@
       "title": "Active scanner 167.94.145.18 (3968 reports)"
     },
     {
+      "id": "rmw-payload-Dieckhoff_Textilsysteme-2026-12-30T22_52_19_866179_00_00",
+      "timestamp": "2026-12-30T22:52:19.866Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "DE",
+      "indicator": "Dieckhoff Textilsysteme",
+      "title": "payload claimed Dieckhoff Textilsysteme (Manufacturing)"
+    },
+    {
+      "id": "rmw-payload-S__e_Schachtel_Manufaktur-2026-12-30T22_50_38_566530_00_00",
+      "timestamp": "2026-12-30T22:50:38.566Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "DE",
+      "indicator": "Süße Schachtel Manufaktur",
+      "title": "payload claimed Süße Schachtel Manufaktur (Manufacturing)"
+    },
+    {
+      "id": "rmw-CuckLeaks-Openly-2026-12-30T22_31_21_027244_00_00",
+      "timestamp": "2026-12-30T22:31:21.027Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Openly",
+      "title": "CuckLeaks claimed Openly (Financial Services)"
+    },
+    {
       "id": "rmw-BrainCipher-arnamarketing_com-2026-12-30T20_51_20_641543_00_00",
       "timestamp": "2026-12-30T20:51:20.641Z",
       "category": "RMW",
@@ -514,61 +569,6 @@
       "dst_cc": "IT",
       "indicator": "studiodechiara.eu",
       "title": "lockbit5 claimed studiodechiara.eu (Professional Services)"
-    },
-    {
-      "id": "rmw-2027_Dataleaks-mccabes_com-2026-12-29T23_20_58_863110_00_00",
-      "timestamp": "2026-12-29T23:20:58.863Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "mccabes.com",
-      "title": "2027 Dataleaks claimed mccabes.com (Retail & E-Commerce)"
-    },
-    {
-      "id": "rmw-2027_Dataleaks-gpdgroup_com-2026-12-29T23_20_22_780303_00_00",
-      "timestamp": "2026-12-29T23:20:22.780Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "gpdgroup.com",
-      "title": "2027 Dataleaks claimed gpdgroup.com (Professional Services)"
-    },
-    {
-      "id": "dshield-91.191.209.198-2026-12-29T22",
-      "timestamp": "2026-12-29T22:38:17.197Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "91.191.209.198",
-      "title": "Active scanner 91.191.209.198 (8153 reports)"
-    },
-    {
-      "id": "dshield-185.94.111.1-2026-12-29T22",
-      "timestamp": "2026-12-29T22:38:17.197Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "185.94.111.1",
-      "title": "Active scanner 185.94.111.1 (7310 reports)"
-    },
-    {
-      "id": "dshield-74.50.61.103-2026-12-29T22",
-      "timestamp": "2026-12-29T22:38:17.197Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "74.50.61.103",
-      "title": "Active scanner 74.50.61.103 (5888 reports)"
     }
   ]
 }
