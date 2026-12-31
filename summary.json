@@ -1,25 +1,91 @@
 {
-  "updatedAt": "2026-12-31T07:52:01.851Z",
+  "updatedAt": "2026-12-31T16:11:09.522Z",
   "counts": {
-    "h24": 43,
-    "d7": 631,
-    "d30": 1075
+    "h24": 46,
+    "d7": 627,
+    "d30": 1081
   },
   "byCategory24h": {
-    "RMW": 14,
-    "SCAN": 29
+    "SCAN": 33,
+    "RMW": 13
   },
   "topSources24h": [
     [
       "CN",
-      29
+      33
     ],
     [
       "RU",
-      14
+      13
     ]
   ],
   "recent": [
+    {
+      "id": "dshield-134.209.43.25-2026-12-31T16",
+      "timestamp": "2026-12-31T16:11:09.522Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "134.209.43.25",
+      "title": "Active scanner 134.209.43.25 (1 reports)"
+    },
+    {
+      "id": "dshield-208.53.50.22-2026-12-31T16",
+      "timestamp": "2026-12-31T16:11:09.522Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "208.53.50.22",
+      "title": "Active scanner 208.53.50.22 (1 reports)"
+    },
+    {
+      "id": "dshield-34.130.208.131-2026-12-31T16",
+      "timestamp": "2026-12-31T16:11:09.522Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "34.130.208.131",
+      "title": "Active scanner 34.130.208.131 (1 reports)"
+    },
+    {
+      "id": "dshield-54.149.154.160-2026-12-31T16",
+      "timestamp": "2026-12-31T16:11:09.522Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "54.149.154.160",
+      "title": "Active scanner 54.149.154.160 (1 reports)"
+    },
+    {
+      "id": "rmw-BrainCipher-tdk_com-2026-12-31T08_21_19_602610_00_00",
+      "timestamp": "2026-12-31T08:21:19.602Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "JP",
+      "indicator": "tdk.com",
+      "title": "BrainCipher claimed tdk.com (Manufacturing)"
+    },
+    {
+      "id": "rmw-everest-Mr_Hi_Smart_-2026-12-31T04_05_46_033836_00_00",
+      "timestamp": "2026-12-31T04:05:46.033Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Mr.Hi Smart+",
+      "title": "everest claimed Mr.Hi Smart+ (Technology)"
+    },
     {
       "id": "rmw-everest-health_and_life_AG-2026-12-31T03_10_59_829424_00_00",
       "timestamp": "2026-12-31T03:10:59.829Z",
@@ -503,72 +569,6 @@
       "dst_cc": "US",
       "indicator": "Blue Cross and Blue Shield of Illinois",
       "title": "N0n claimed Blue Cross and Blue Shield of Illinois (Healthcare)"
-    },
-    {
-      "id": "rmw-Sub-Rosa-S____L__-2026-12-30T02_45_58_942328_00_00",
-      "timestamp": "2026-12-30T02:45:58.942Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "S___ L__",
-      "title": "Sub-Rosa claimed S___ L__ (Not Found)"
-    },
-    {
-      "id": "rmw-N0n-Blue_Cross_Blue_Shield_of_Arizona-2026-12-30T00_25_51_131584_00_00",
-      "timestamp": "2026-12-30T00:25:51.131Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Blue Cross Blue Shield of Arizona",
-      "title": "N0n claimed Blue Cross Blue Shield of Arizona (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Texas-2026-12-30T00_25_11_722135_00_00",
-      "timestamp": "2026-12-30T00:25:11.722Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Blue Cross and Blue Shield of Texas",
-      "title": "N0n claimed Blue Cross and Blue Shield of Texas (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Blue_Cross_Blue_Shield_of_Oklahoma-2026-12-30T00_24_36_025944_00_00",
-      "timestamp": "2026-12-30T00:24:36.025Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Blue Cross Blue Shield of Oklahoma",
-      "title": "N0n claimed Blue Cross Blue Shield of Oklahoma (Healthcare)"
-    },
-    {
-      "id": "rmw-N0n-Blue_Cross_and_Blue_Shield_of_Montana-2026-12-30T00_24_00_073717_00_00",
-      "timestamp": "2026-12-30T00:24:00.073Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Blue Cross and Blue Shield of Montana",
-      "title": "N0n claimed Blue Cross and Blue Shield of Montana (Healthcare)"
-    },
-    {
-      "id": "rmw-lockbit5-studiodechiara_eu-2026-12-29T23_52_02_802289_00_00",
-      "timestamp": "2026-12-29T23:52:02.802Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "IT",
-      "indicator": "studiodechiara.eu",
-      "title": "lockbit5 claimed studiodechiara.eu (Professional Services)"
     }
   ]
 }

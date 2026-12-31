@@ -1,4 +1,10 @@
 id,timestamp,category,source,severity,src_cc,dst_cc,indicator,title
+dshield-134.209.43.25-2026-12-31T16,2026-12-31T16:11:09.522Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,134.209.43.25,Active scanner 134.209.43.25 (1 reports)
+dshield-208.53.50.22-2026-12-31T16,2026-12-31T16:11:09.522Z,SCAN,SANS-DSHIELD,MEDIUM,CN,DE,208.53.50.22,Active scanner 208.53.50.22 (1 reports)
+dshield-34.130.208.131-2026-12-31T16,2026-12-31T16:11:09.522Z,SCAN,SANS-DSHIELD,MEDIUM,CN,NL,34.130.208.131,Active scanner 34.130.208.131 (1 reports)
+dshield-54.149.154.160-2026-12-31T16,2026-12-31T16:11:09.522Z,SCAN,SANS-DSHIELD,MEDIUM,CN,SG,54.149.154.160,Active scanner 54.149.154.160 (1 reports)
+rmw-BrainCipher-tdk_com-2026-12-31T08_21_19_602610_00_00,2026-12-31T08:21:19.602Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,JP,tdk.com,BrainCipher claimed tdk.com (Manufacturing)
+rmw-everest-Mr_Hi_Smart_-2026-12-31T04_05_46_033836_00_00,2026-12-31T04:05:46.033Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Mr.Hi Smart+,everest claimed Mr.Hi Smart+ (Technology)
 rmw-everest-health_and_life_AG-2026-12-31T03_10_59_829424_00_00,2026-12-31T03:10:59.829Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,CH,health and life AG,everest claimed health and life AG (Healthcare)
 rmw-Wasp-Palm_Beach_County-2026-12-31T03_02_18_996866_00_00,2026-12-31T03:02:18.996Z,RMW,RANSOMWARE.LIVE,CRITICAL,RU,US,Palm Beach County,Wasp claimed Palm Beach County (Government & Defense)
 dshield-134.209.43.25-2026-12-31T00,2026-12-31T00:56:59.916Z,SCAN,SANS-DSHIELD,MEDIUM,CN,IE,134.209.43.25,Active scanner 134.209.43.25 (1 reports)
