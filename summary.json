@@ -1,25 +1,179 @@
 {
-  "updatedAt": "2026-12-31T22:33:29.705Z",
+  "updatedAt": "2027-01-01T03:39:55.741Z",
   "counts": {
-    "h24": 42,
-    "d7": 596,
-    "d30": 1084
+    "h24": 23,
+    "d7": 608,
+    "d30": 1098
   },
   "byCategory24h": {
-    "RMW": 9,
-    "SCAN": 33
+    "SCAN": 17,
+    "RMW": 6
   },
   "topSources24h": [
     [
       "CN",
-      33
+      17
     ],
     [
       "RU",
-      9
+      6
     ]
   ],
   "recent": [
+    {
+      "id": "dshield-1.241.174.81-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "1.241.174.81",
+      "title": "Active scanner 1.241.174.81 (1 reports)"
+    },
+    {
+      "id": "dshield-67.140.155.157-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "67.140.155.157",
+      "title": "Active scanner 67.140.155.157 (1 reports)"
+    },
+    {
+      "id": "dshield-64.110.82.143-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "64.110.82.143",
+      "title": "Active scanner 64.110.82.143 (1 reports)"
+    },
+    {
+      "id": "dshield-39.64.105.162-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "39.64.105.162",
+      "title": "Active scanner 39.64.105.162 (1 reports)"
+    },
+    {
+      "id": "dshield-34.234.70.36-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "34.234.70.36",
+      "title": "Active scanner 34.234.70.36 (1 reports)"
+    },
+    {
+      "id": "dshield-31.41.69.151-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "31.41.69.151",
+      "title": "Active scanner 31.41.69.151 (1 reports)"
+    },
+    {
+      "id": "dshield-178.30.105.181-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "178.30.105.181",
+      "title": "Active scanner 178.30.105.181 (1 reports)"
+    },
+    {
+      "id": "dshield-153.221.74.242-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "153.221.74.242",
+      "title": "Active scanner 153.221.74.242 (1 reports)"
+    },
+    {
+      "id": "dshield-150.147.160.87-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "150.147.160.87",
+      "title": "Active scanner 150.147.160.87 (1 reports)"
+    },
+    {
+      "id": "dshield-13.218.249.2-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "13.218.249.2",
+      "title": "Active scanner 13.218.249.2 (1 reports)"
+    },
+    {
+      "id": "dshield-117.200.85.86-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "117.200.85.86",
+      "title": "Active scanner 117.200.85.86 (1 reports)"
+    },
+    {
+      "id": "dshield-102.219.162.117-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "102.219.162.117",
+      "title": "Active scanner 102.219.162.117 (1 reports)"
+    },
+    {
+      "id": "dshield-92.124.161.201-2027-01-01T03",
+      "timestamp": "2027-01-01T03:39:55.741Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "92.124.161.201",
+      "title": "Active scanner 92.124.161.201 (1 reports)"
+    },
+    {
+      "id": "rmw-iah6477-freshedgefood-2026-12-31T20_57_26_989197_00_00",
+      "timestamp": "2026-12-31T20:57:26.989Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "freshedgefood",
+      "title": "iah6477 claimed freshedgefood (Agriculture and Food Production)"
+    },
     {
       "id": "rmw-Kodot-medsimple_com-2026-12-31T16_53_41_490085_00_00",
       "timestamp": "2026-12-31T16:53:41.490Z",
@@ -415,160 +569,6 @@
       "dst_cc": "IE",
       "indicator": "167.94.145.23",
       "title": "Active scanner 167.94.145.23 (4031 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.21-2026-12-30T23",
-      "timestamp": "2026-12-30T23:14:33.350Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "167.94.145.21",
-      "title": "Active scanner 167.94.145.21 (3996 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.26-2026-12-30T23",
-      "timestamp": "2026-12-30T23:14:33.350Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "167.94.145.26",
-      "title": "Active scanner 167.94.145.26 (3986 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.17-2026-12-30T23",
-      "timestamp": "2026-12-30T23:14:33.350Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "167.94.145.17",
-      "title": "Active scanner 167.94.145.17 (3984 reports)"
-    },
-    {
-      "id": "dshield-167.94.145.18-2026-12-30T23",
-      "timestamp": "2026-12-30T23:14:33.350Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "167.94.145.18",
-      "title": "Active scanner 167.94.145.18 (3968 reports)"
-    },
-    {
-      "id": "rmw-payload-Dieckhoff_Textilsysteme-2026-12-30T22_52_19_866179_00_00",
-      "timestamp": "2026-12-30T22:52:19.866Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Dieckhoff Textilsysteme",
-      "title": "payload claimed Dieckhoff Textilsysteme (Manufacturing)"
-    },
-    {
-      "id": "rmw-payload-S__e_Schachtel_Manufaktur-2026-12-30T22_50_38_566530_00_00",
-      "timestamp": "2026-12-30T22:50:38.566Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Süße Schachtel Manufaktur",
-      "title": "payload claimed Süße Schachtel Manufaktur (Manufacturing)"
-    },
-    {
-      "id": "rmw-CuckLeaks-Openly-2026-12-30T22_31_21_027244_00_00",
-      "timestamp": "2026-12-30T22:31:21.027Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Openly",
-      "title": "CuckLeaks claimed Openly (Financial Services)"
-    },
-    {
-      "id": "rmw-BrainCipher-arnamarketing_com-2026-12-30T20_51_20_641543_00_00",
-      "timestamp": "2026-12-30T20:51:20.641Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "BR",
-      "indicator": "arnamarketing.com",
-      "title": "BrainCipher claimed arnamarketing.com (Professional Services)"
-    },
-    {
-      "id": "rmw-rhysida-US_Conec-2026-12-30T20_39_46_160241_00_00",
-      "timestamp": "2026-12-30T20:39:46.160Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "US Conec",
-      "title": "rhysida claimed US Conec (Manufacturing)"
-    },
-    {
-      "id": "rmw-qilin-Berger_Logistik-2026-12-30T18_23_43_948822_00_00",
-      "timestamp": "2026-12-30T18:23:43.948Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Berger Logistik",
-      "title": "qilin claimed Berger Logistik (Transportation)"
-    },
-    {
-      "id": "rmw-qilin-Amerilodge_Group-2026-12-30T18_23_06_926892_00_00",
-      "timestamp": "2026-12-30T18:23:06.926Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Amerilodge Group",
-      "title": "qilin claimed Amerilodge Group (Hospitality)"
-    },
-    {
-      "id": "rmw-qilin-National_Beverage-2026-12-30T18_22_27_298594_00_00",
-      "timestamp": "2026-12-30T18:22:27.298Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "National Beverage",
-      "title": "qilin claimed National Beverage (Retail & E-Commerce)"
-    },
-    {
-      "id": "rmw-Red_John-Exodus-2026-12-30T18_07_35_710745_00_00",
-      "timestamp": "2026-12-30T18:07:35.710Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Exodus",
-      "title": "Red John claimed Exodus (Technology)"
-    },
-    {
-      "id": "rmw-rhysida-Waller_County_Sheriff_Office-2026-12-30T15_03_25_426975_00_00",
-      "timestamp": "2026-12-30T15:03:25.426Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "Waller County Sheriff Office",
-      "title": "rhysida claimed Waller County Sheriff Office (Government & Defense)"
     }
   ]
 }
