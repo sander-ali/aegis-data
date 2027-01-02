@@ -1,25 +1,311 @@
 {
-  "updatedAt": "2027-01-02T01:53:11.558Z",
+  "updatedAt": "2027-01-02T08:56:21.937Z",
   "counts": {
-    "h24": 82,
-    "d7": 588,
-    "d30": 1170
+    "h24": 98,
+    "d7": 592,
+    "d30": 1201
   },
   "byCategory24h": {
-    "SCAN": 64,
-    "RMW": 18
+    "SCAN": 76,
+    "RMW": 22
   },
   "topSources24h": [
     [
       "CN",
-      64
+      76
     ],
     [
       "RU",
-      18
+      22
     ]
   ],
   "recent": [
+    {
+      "id": "dshield-45.156.128.103-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "45.156.128.103",
+      "title": "Active scanner 45.156.128.103 (57 reports)"
+    },
+    {
+      "id": "dshield-198.211.102.81-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "198.211.102.81",
+      "title": "Active scanner 198.211.102.81 (10 reports)"
+    },
+    {
+      "id": "dshield-167.99.221.8-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "167.99.221.8",
+      "title": "Active scanner 167.99.221.8 (5 reports)"
+    },
+    {
+      "id": "dshield-157.245.132.0-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "157.245.132.0",
+      "title": "Active scanner 157.245.132.0 (4 reports)"
+    },
+    {
+      "id": "dshield-85.132.96.210-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "85.132.96.210",
+      "title": "Active scanner 85.132.96.210 (3 reports)"
+    },
+    {
+      "id": "dshield-34.225.66.6-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "34.225.66.6",
+      "title": "Active scanner 34.225.66.6 (2 reports)"
+    },
+    {
+      "id": "dshield-1.175.85.39-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "1.175.85.39",
+      "title": "Active scanner 1.175.85.39 (1 reports)"
+    },
+    {
+      "id": "dshield-1.223.227.114-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "1.223.227.114",
+      "title": "Active scanner 1.223.227.114 (1 reports)"
+    },
+    {
+      "id": "dshield-1.39.135.241-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "1.39.135.241",
+      "title": "Active scanner 1.39.135.241 (1 reports)"
+    },
+    {
+      "id": "dshield-101.36.107.228-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "101.36.107.228",
+      "title": "Active scanner 101.36.107.228 (1 reports)"
+    },
+    {
+      "id": "dshield-103.109.244.119-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "103.109.244.119",
+      "title": "Active scanner 103.109.244.119 (1 reports)"
+    },
+    {
+      "id": "dshield-101.67.137.50-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "101.67.137.50",
+      "title": "Active scanner 101.67.137.50 (1 reports)"
+    },
+    {
+      "id": "dshield-101.68.14.92-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "101.68.14.92",
+      "title": "Active scanner 101.68.14.92 (1 reports)"
+    },
+    {
+      "id": "dshield-102.207.208.36-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "102.207.208.36",
+      "title": "Active scanner 102.207.208.36 (1 reports)"
+    },
+    {
+      "id": "dshield-1.175.112.12-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "1.175.112.12",
+      "title": "Active scanner 1.175.112.12 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.183.99-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "AU",
+      "indicator": "1.174.183.99",
+      "title": "Active scanner 1.174.183.99 (1 reports)"
+    },
+    {
+      "id": "dshield-1.173.26.103-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "CA",
+      "indicator": "1.173.26.103",
+      "title": "Active scanner 1.173.26.103 (1 reports)"
+    },
+    {
+      "id": "dshield-1.173.60.25-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "FR",
+      "indicator": "1.173.60.25",
+      "title": "Active scanner 1.173.60.25 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.142.97-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "US",
+      "indicator": "1.174.142.97",
+      "title": "Active scanner 1.174.142.97 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.143.48-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "GB",
+      "indicator": "1.174.143.48",
+      "title": "Active scanner 1.174.143.48 (1 reports)"
+    },
+    {
+      "id": "dshield-98.93.128.208-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "IE",
+      "indicator": "98.93.128.208",
+      "title": "Active scanner 98.93.128.208 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.149.75-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "DE",
+      "indicator": "1.174.149.75",
+      "title": "Active scanner 1.174.149.75 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.151.106-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "NL",
+      "indicator": "1.174.151.106",
+      "title": "Active scanner 1.174.151.106 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.160.108-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "SG",
+      "indicator": "1.174.160.108",
+      "title": "Active scanner 1.174.160.108 (1 reports)"
+    },
+    {
+      "id": "dshield-1.174.164.108-2027-01-02T08",
+      "timestamp": "2027-01-02T08:56:21.937Z",
+      "category": "SCAN",
+      "source": "SANS-DSHIELD",
+      "severity": "MEDIUM",
+      "src_cc": "CN",
+      "dst_cc": "JP",
+      "indicator": "1.174.164.108",
+      "title": "Active scanner 1.174.164.108 (1 reports)"
+    },
+    {
+      "id": "rmw-Whitearmor-Clayton_Homes-2027-01-02T03_59_11_126493_00_00",
+      "timestamp": "2027-01-02T03:59:11.126Z",
+      "category": "RMW",
+      "source": "RANSOMWARE.LIVE",
+      "severity": "CRITICAL",
+      "src_cc": "RU",
+      "dst_cc": "US",
+      "indicator": "Clayton Homes",
+      "title": "Whitearmor claimed Clayton Homes (Manufacturing)"
+    },
     {
       "id": "dshield-98.93.128.208-2027-01-02T01",
       "timestamp": "2027-01-02T01:53:11.558Z",
@@ -283,292 +569,6 @@
       "dst_cc": "SG",
       "indicator": "1.174.151.106",
       "title": "Active scanner 1.174.151.106 (1 reports)"
-    },
-    {
-      "id": "dshield-1.174.160.108-2027-01-02T01",
-      "timestamp": "2027-01-02T01:53:11.558Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "1.174.160.108",
-      "title": "Active scanner 1.174.160.108 (1 reports)"
-    },
-    {
-      "id": "dshield-1.241.174.81-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "1.241.174.81",
-      "title": "Active scanner 1.241.174.81 (1 reports)"
-    },
-    {
-      "id": "dshield-67.140.155.157-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "67.140.155.157",
-      "title": "Active scanner 67.140.155.157 (1 reports)"
-    },
-    {
-      "id": "dshield-64.110.82.143-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "64.110.82.143",
-      "title": "Active scanner 64.110.82.143 (1 reports)"
-    },
-    {
-      "id": "dshield-39.64.105.162-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "SG",
-      "indicator": "39.64.105.162",
-      "title": "Active scanner 39.64.105.162 (1 reports)"
-    },
-    {
-      "id": "dshield-34.234.70.36-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "JP",
-      "indicator": "34.234.70.36",
-      "title": "Active scanner 34.234.70.36 (1 reports)"
-    },
-    {
-      "id": "dshield-31.41.69.151-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "AU",
-      "indicator": "31.41.69.151",
-      "title": "Active scanner 31.41.69.151 (1 reports)"
-    },
-    {
-      "id": "dshield-178.30.105.181-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "CA",
-      "indicator": "178.30.105.181",
-      "title": "Active scanner 178.30.105.181 (1 reports)"
-    },
-    {
-      "id": "dshield-153.221.74.242-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "FR",
-      "indicator": "153.221.74.242",
-      "title": "Active scanner 153.221.74.242 (1 reports)"
-    },
-    {
-      "id": "dshield-150.147.160.87-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "US",
-      "indicator": "150.147.160.87",
-      "title": "Active scanner 150.147.160.87 (1 reports)"
-    },
-    {
-      "id": "dshield-13.218.249.2-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "GB",
-      "indicator": "13.218.249.2",
-      "title": "Active scanner 13.218.249.2 (1 reports)"
-    },
-    {
-      "id": "dshield-117.200.85.86-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "117.200.85.86",
-      "title": "Active scanner 117.200.85.86 (1 reports)"
-    },
-    {
-      "id": "dshield-102.219.162.117-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "DE",
-      "indicator": "102.219.162.117",
-      "title": "Active scanner 102.219.162.117 (1 reports)"
-    },
-    {
-      "id": "dshield-92.124.161.201-2027-01-01T20",
-      "timestamp": "2027-01-01T20:45:09.433Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "NL",
-      "indicator": "92.124.161.201",
-      "title": "Active scanner 92.124.161.201 (1 reports)"
-    },
-    {
-      "id": "rmw-Kodot-rupp_edu_kh-2027-01-01T19_52_55_543911_00_00",
-      "timestamp": "2027-01-01T19:52:55.543Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "KH",
-      "indicator": "rupp.edu.kh",
-      "title": "Kodot claimed rupp.edu.kh (Education)"
-    },
-    {
-      "id": "rmw-Kodot-______gouv_fr-2027-01-01T19_52_41_059933_00_00",
-      "timestamp": "2027-01-01T19:52:41.059Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "FR",
-      "indicator": "*****.gouv.fr",
-      "title": "Kodot claimed *****.gouv.fr (Government & Defense)"
-    },
-    {
-      "id": "rmw-payload-RUMP_STRAHLANLAGEN_GmbH___Co__KG-2027-01-01T19_13_22_032089_00_00",
-      "timestamp": "2027-01-01T19:13:22.032Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "RUMP STRAHLANLAGEN GmbH & Co. KG",
-      "title": "payload claimed RUMP STRAHLANLAGEN GmbH & Co. KG (Manufacturing)"
-    },
-    {
-      "id": "rmw-payload-Springer_GmbH-2027-01-01T19_12_31_312247_00_00",
-      "timestamp": "2027-01-01T19:12:31.312Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "DE",
-      "indicator": "Springer GmbH",
-      "title": "payload claimed Springer GmbH (Manufacturing)"
-    },
-    {
-      "id": "rmw-Wasp-AXA_Sigorta-2027-01-01T18_53_54_759395_00_00",
-      "timestamp": "2027-01-01T18:53:54.759Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "TR",
-      "indicator": "AXA Sigorta",
-      "title": "Wasp claimed AXA Sigorta (Financial Services)"
-    },
-    {
-      "id": "rmw-Redpipe-hy___al-2027-01-01T17_32_05_235301_00_00",
-      "timestamp": "2027-01-01T17:32:05.235Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "hy***al",
-      "title": "Redpipe claimed hy***al (Not Found)"
-    },
-    {
-      "id": "rmw-lockbit5-islandsmilesdental_com-2027-01-01T16_20_16_809358_00_00",
-      "timestamp": "2027-01-01T16:20:16.809Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "islandsmilesdental.com",
-      "title": "lockbit5 claimed islandsmilesdental.com (Healthcare)"
-    },
-    {
-      "id": "rmw-lockbit5-tokengroup_com-2027-01-01T16_18_17_188670_00_00",
-      "timestamp": "2027-01-01T16:18:17.188Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "CN",
-      "indicator": "tokengroup.com",
-      "title": "lockbit5 claimed tokengroup.com (Technology)"
-    },
-    {
-      "id": "rmw-lockbit5-posteitaliane_it-2027-01-01T16_16_21_043981_00_00",
-      "timestamp": "2027-01-01T16:16:21.043Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "IT",
-      "indicator": "posteitaliane.it",
-      "title": "lockbit5 claimed posteitaliane.it (Transportation)"
-    },
-    {
-      "id": "rmw-lockbit5-elmobadara_com-2027-01-01T16_14_22_090117_00_00",
-      "timestamp": "2027-01-01T16:14:22.090Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "EG",
-      "indicator": "elmobadara.com",
-      "title": "lockbit5 claimed elmobadara.com (Other)"
-    },
-    {
-      "id": "rmw-Paradox-T__-2027-01-01T15_30_56_964937_00_00",
-      "timestamp": "2027-01-01T15:30:56.964Z",
-      "category": "RMW",
-      "source": "RANSOMWARE.LIVE",
-      "severity": "CRITICAL",
-      "src_cc": "RU",
-      "dst_cc": "US",
-      "indicator": "T**",
-      "title": "Paradox claimed T** (Not Found)"
-    },
-    {
-      "id": "dshield-1.241.174.81-2027-01-01T12",
-      "timestamp": "2027-01-01T12:25:57.084Z",
-      "category": "SCAN",
-      "source": "SANS-DSHIELD",
-      "severity": "MEDIUM",
-      "src_cc": "CN",
-      "dst_cc": "IE",
-      "indicator": "1.241.174.81",
-      "title": "Active scanner 1.241.174.81 (1 reports)"
     }
   ]
 }
